@@ -217,7 +217,7 @@ for (const q of quarterly) {
   const sum = quarterly.filter((r) => r.measure === q.measure && r.fiscal_year === q.fiscal_year).reduce((s, r) => s + r.value, 0);
   q.sums_to_annual = a ? sum === a.value : "";
   const n = [];
-  if (q.fiscal_year === 2007 && q.fiscal_quarter === "Q3") n.push("The iPhone went on sale on 29 June 2007, two days before the quarter ended.");
+  if (q.fiscal_year === 2007 && q.fiscal_quarter === "Q3") n.push("The iPhone went on sale on 29 June 2007; this quarter includes sales on 29 and 30 June.");
   if (q.fiscal_quarter === "Q1" && weeks(q.fiscal_year) === 53) n.push("14-week quarter (53-week fiscal year).");
   if (q.derived) n.push(`Derived: fiscal-year figure minus Q1-Q3${q.fiscal_year === 2007 ? " (Q3 only: no iPhone sales before)" : ""}.`);
   if (a && !q.sums_to_annual) n.push(`On the basis first reported: the four quarters sum to ${sum.toLocaleString("en-US")}, the first-reported fiscal-year figure, not the restated ${a.value.toLocaleString("en-US")} in iphone-annual.csv (Apple did not restate these quarters).`);

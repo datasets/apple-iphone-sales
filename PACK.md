@@ -4,14 +4,14 @@ Every number below is recomputed by the command in FACT.md from `data/iphone-ann
 
 ## Short post (own channels, up to ~280 characters)
 
-Apple's iPhone net sales hit $254.1bn in fiscal 2026, 54% above fiscal 2018 ($164.9bn), the last year Apple said how many iPhones it sold (217.7m). Units and revenue by year and quarter from SEC filings, restatements flagged: datahub.io/core/apple-iphone-sales
+iPhone net sales reached $254.1bn in FY2026, 54% above restated FY2018 ($164.9bn). Units reporting ended in FY2018 at 217.7m. Annual and quarterly SEC data (Q4 derived): datahub.io/core/apple-iphone-sales
 
 ## Longer post (~100 words)
 
-How many iPhones does Apple sell? Its filings stopped saying after fiscal 2018, when it sold 217.7 million, 5.8% fewer than the 2015 peak of 231.2 million. Revenue kept going: iPhone net sales were $254.1 billion in fiscal 2026, 54% more than in fiscal 2018 and 21% more than in fiscal 2025, and the December 2025 quarter ($85.3 billion) is the biggest in the series. This dataset takes iPhone net sales (FY2007-FY2026) and units (FY2007-FY2018) by year and quarter straight from Apple's 10-K and 10-Q filings, keeps first-reported figures alongside restated ones, and links every row to its filing. Public domain.
+Apple stopped reporting iPhone units after FY2018: 217.7 million, 5.8% below the FY2007-FY2018 peak of 231.2 million in FY2015. Net sales reached $254.1 billion in FY2026, 54% above restated FY2018 and 21% above FY2025. The quarter ended 27 December 2025 ($85.3 billion) leads Q3 FY2007-Q4 FY2026, including derived Q4s. This dataset covers net sales for FY2007-FY2026 and units for FY2007-FY2018, annually and quarterly. Figures come from SEC filings; Q4s are derived as fiscal year minus Q1-Q3. First-reported values and source links are retained. The factual data are public domain.
 
 ## Hook lines / alt texts
 
-1. Hook: "Apple stopped saying how many iPhones it sells after 2018. iPhone revenue has since risen 54%, to $254.1bn in fiscal 2026." Alt text: Bar chart of iPhone net sales by Apple fiscal year, FY2007 to FY2026, with a line for units sold that ends at 217.7 million in FY2018; net sales rise from $164.9 billion in FY2018 to $254.1 billion in FY2026.
-2. Hook: "Peak iPhone units came in fiscal 2015: 231.2 million. By fiscal 2018, the last year Apple reported them, it was 217.7 million." Alt text: Line chart of iPhone units sold by fiscal year, FY2007 to FY2018, peaking at 231.2 million in FY2015 and ending at 217.7 million in FY2018.
-3. Hook: "Apple's December 2025 quarter: $85.3bn of iPhone sales, the biggest quarter in SEC filings going back to the iPhone's launch in 2007." Alt text: Bar chart of quarterly iPhone net sales, Q1 FY2019 to Q4 FY2026, with the tallest bar at Q1 FY2026 (quarter to 27 December 2025), $85.3 billion.
+1. Hook: "Apple stopped reporting iPhone units after FY2018. FY2026 iPhone net sales were $254.1bn, 54% above restated FY2018." Alt text: Bar chart of iPhone net sales by Apple fiscal year, FY2007 to FY2026, with a line for units sold that ends at 217.7 million in FY2018; net sales rise from restated FY2018 net sales of $164.9 billion to $254.1 billion in FY2026.
+2. Hook: "Among reported FY2007-FY2018 figures, iPhone units peaked in FY2015 at 231.2 million. The final reported year, FY2018, was 217.7 million." Alt text: Line chart of iPhone units sold by fiscal year, FY2007 to FY2018, peaking at 231.2 million in FY2015 and ending at 217.7 million in FY2018.
+3. Hook: "Apple's quarter ended 27 December 2025: $85.3bn of iPhone net sales, the highest in Q3 FY2007-Q4 FY2026, including derived Q4s." Alt text: Bar chart of quarterly iPhone net sales, Q1 FY2019 to Q4 FY2026, with the tallest bar at Q1 FY2026 (quarter to 27 December 2025), $85.3 billion. Q4 values are derived as fiscal-year sales minus Q1-Q3.

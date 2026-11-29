@@ -1,7 +1,7 @@
 {
   "name": "apple-iphone-sales",
   "title": "Apple iPhone Sales: Units FY2007-FY2018 and Net Sales FY2007-FY2026",
-  "description": "Apple's iPhone net sales by fiscal year and quarter from FY2007 to FY2026, and iPhone units sold from FY2007 to FY2018 (a closed series: Apple stopped reporting units after FY2018), taken from the tables in Apple's 10-K and 10-Q filings on SEC EDGAR. Each row gives the latest figure, keeps the first-reported figure alongside, and cites the filing's accession number and document URL. Updated quarterly from SEC EDGAR.",
+  "description": "Apple's iPhone net sales by fiscal year and quarter from FY2007 to FY2026, and iPhone units sold from FY2007 to FY2018 (a closed series: Apple stopped reporting units after FY2018), taken from the tables in Apple's 10-K and 10-Q filings on SEC EDGAR. The annual and quarterly files retain the latest available values alongside first-reported values; Q4 values are derived. The audit file preserves individual reported observations. Every row cites its source filing. Updated quarterly from SEC EDGAR.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/apple-iphone-sales",
@@ -71,7 +71,7 @@
                 "units_sold"
               ]
             },
-            "description": "net_sales: iPhone net sales as Apple reports them (to FY2010 'iPhone and related products and services', including iPhone accessories; accessories excluded from the FY2013 presentation; from the FY2019 presentation, the deferred value of bundled Maps, Siri and free iCloud services excluded). units_sold: iPhone units sold, reported to FY2018 only."
+            "description": "net_sales: iPhone net sales. Filings through FY2012 use 'iPhone and related products and services', including accessories. The FY2013 presentation excludes accessories and restates FY2011-FY2012 annual figures and FY2012 quarters. From FY2019, amortization of the deferred value of bundled Maps, Siri and free iCloud services is classified in Services; FY2017-FY2018 annual figures and FY2018 quarters are reclassified. See README for reporting-basis differences. units_sold: iPhone units sold, reported through FY2018 only."
           },
           {
             "name": "value",
@@ -96,7 +96,7 @@
           {
             "name": "label_as_reported",
             "type": "string",
-            "description": "The row label in that filing's table."
+            "description": "Row label from the filing, with registered-trademark symbols and trailing footnote markers removed."
           },
           {
             "name": "accession",
@@ -199,7 +199,7 @@
                 "units_sold"
               ]
             },
-            "description": "net_sales: iPhone net sales as Apple reports them (to FY2010 'iPhone and related products and services', including iPhone accessories; accessories excluded from the FY2013 presentation; from the FY2019 presentation, the deferred value of bundled Maps, Siri and free iCloud services excluded). units_sold: iPhone units sold, reported to FY2018 only."
+            "description": "net_sales: iPhone net sales. Filings through FY2012 use 'iPhone and related products and services', including accessories. The FY2013 presentation excludes accessories and restates FY2011-FY2012 annual figures and FY2012 quarters. From FY2019, amortization of the deferred value of bundled Maps, Siri and free iCloud services is classified in Services; FY2017-FY2018 annual figures and FY2018 quarters are reclassified. See README for reporting-basis differences. units_sold: iPhone units sold, reported through FY2018 only."
           },
           {
             "name": "value",
@@ -224,7 +224,7 @@
           {
             "name": "derived",
             "type": "boolean",
-            "description": "true for Q4: fiscal-year figure (10-K) minus Q1-Q3 (10-Qs). Apple does not report Q4 on its own."
+            "description": "true for Q4: derived from the fiscal-year figure minus Q1-Q3, using one reporting basis."
           },
           {
             "name": "accession",
@@ -253,7 +253,7 @@
           {
             "name": "first_reported_value",
             "type": "integer",
-            "description": "The figure as first reported (before any restatement)."
+            "description": "Q1-Q3: the figure as first reported. Q4: the value derived from the first-reported annual figure minus first-reported Q1-Q3."
           },
           {
             "name": "first_reported_accession",
@@ -261,7 +261,7 @@
             "constraints": {
               "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
             },
-            "description": "SEC accession number of the filing that first reported the figure."
+            "description": "Q1-Q3: accession of the filing that first reported the figure. Q4: accession of the annual filing used for the first derived value."
           },
           {
             "name": "restated",
@@ -318,7 +318,7 @@
                 "Q1-Q3"
               ]
             },
-            "description": "FY: fiscal year; Q1-Q3: three months; Q1-Q2 and Q1-Q3: year to date."
+            "description": "FY: full fiscal year; Q1, Q2 and Q3: individual fiscal quarters; Q1-Q2: first six fiscal months; Q1-Q3: first nine fiscal months."
           },
           {
             "name": "measure",
@@ -330,7 +330,7 @@
                 "units_sold"
               ]
             },
-            "description": "net_sales: iPhone net sales as Apple reports them (to FY2010 'iPhone and related products and services', including iPhone accessories; accessories excluded from the FY2013 presentation; from the FY2019 presentation, the deferred value of bundled Maps, Siri and free iCloud services excluded). units_sold: iPhone units sold, reported to FY2018 only."
+            "description": "net_sales: iPhone net sales. Filings through FY2012 use 'iPhone and related products and services', including accessories. The FY2013 presentation excludes accessories and restates FY2011-FY2012 annual figures and FY2012 quarters. From FY2019, amortization of the deferred value of bundled Maps, Siri and free iCloud services is classified in Services; FY2017-FY2018 annual figures and FY2018 quarters are reclassified. See README for reporting-basis differences. units_sold: iPhone units sold, reported through FY2018 only."
           },
           {
             "name": "value",
@@ -367,7 +367,7 @@
           {
             "name": "label_as_reported",
             "type": "string",
-            "description": "The row label in the filing's table."
+            "description": "Row label from the filing, with registered-trademark symbols and trailing footnote markers removed."
           },
           {
             "name": "form",
