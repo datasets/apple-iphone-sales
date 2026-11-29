@@ -1,0 +1,19 @@
+TABLE 19
+Three Months Ended	Six Months Ended
+March 27, 2021	March 28, 2020	March 27, 2021	March 28, 2020
+iPhone (1)	$	47,938	$	28,962	$	113,535	$	84,919
+Mac (1)	9,102	5,351	17,777	12,511
+iPad (1)	7,807	4,368	16,242	10,345
+Wearables, Home and Accessories (1)(2)	7,836	6,284	20,807	16,294
+Services (3)	16,901	13,348	32,662	26,063
+Total net sales (4)	$	89,584	$	58,313	$	201,023	$	150,132
+TABLE 42
+Three Months Ended	Six Months Ended
+March 27, 2021	March 28, 2020	Change	March 27, 2021	March 28, 2020	Change
+Net sales by category:
+iPhone (1)	$	47,938	$	28,962	66	%	$	113,535	$	84,919	34	%
+Mac (1)	9,102	5,351	70	%	17,777	12,511	42	%
+iPad (1)	7,807	4,368	79	%	16,242	10,345	57	%
+Wearables, Home and Accessories (1)(2)	7,836	6,284	25	%	20,807	16,294	28	%
+Services (3)	16,901	13,348	27	%	32,662	26,063	25	%
+Total net sales	$	89,584	$	58,313	54	%	$	201,023	$	150,132	34	%

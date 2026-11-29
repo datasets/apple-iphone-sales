@@ -1,0 +1,29 @@
+TABLE 35
+September 30,	September 30,	September 30,
+Three Months Ended
+December 31, 2011	December 25, 2010	Change
+Net Sales by Operating Segment:
+Americas net sales	$	17,714	$	9,218	92%
+Europe net sales	11,256	7,256	55%
+Japan net sales	3,550	1,433	148%
+Asia-Pacific net sales	7,697	4,987	54%
+Retail net sales	6,116	3,847	59%
+Total net sales	$	46,333	$	26,741	73%
+Net Sales by Product:
+Mac Desktops (a)(i)	$	1,936	$	1,731	12%
+Mac Portables (b)(i)	4,662	3,699	26%
+Total Mac net sales	6,598	5,430	22%
+iPod (c)(i)	2,528	3,425	(26%)
+Other music related products and services (d)	2,027	1,431	42%
+iPhone and related products and services (e)(i)	24,417	10,468	133%
+iPad and related products and services (f)(i)	9,153	4,608	99%
+Peripherals and other hardware (g)	766	593	29%
+Software, service and other sales (h)	844	786	7%
+Total net sales	$	46,333	$	26,741	73%
+Unit Sales by Product:
+Mac Desktops	1,479	1,227	21%
+Mac Portables	3,719	2,907	28%
+Total Mac unit sales	5,198	4,134	26%
+iPod unit sales	15,397	19,446	(21%)
+iPhone unit sales	37,044	16,235	128%
+iPad unit sales	15,434	7,331	111%

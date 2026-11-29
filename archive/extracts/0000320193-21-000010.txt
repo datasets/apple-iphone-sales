@@ -1,0 +1,19 @@
+TABLE 19
+Three Months Ended
+December 26, 2020	December 28, 2019
+iPhone (1)	$	65,597	$	55,957
+Mac (1)	8,675	7,160
+iPad (1)	8,435	5,977
+Wearables, Home and Accessories (1)(2)	12,971	10,010
+Services (3)	15,761	12,715
+Total net sales (4)	$	111,439	$	91,819
+TABLE 41
+Three Months Ended
+December 26, 2020	December 28, 2019	Change
+Net sales by category:
+iPhone (1)	$	65,597	$	55,957	17	%
+Mac (1)	8,675	7,160	21	%
+iPad (1)	8,435	5,977	41	%
+Wearables, Home and Accessories (1)(2)	12,971	10,010	30	%
+Services (3)	15,761	12,715	24	%
+Total net sales	$	111,439	$	91,819	21	%

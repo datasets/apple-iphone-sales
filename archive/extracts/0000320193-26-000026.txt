@@ -1,0 +1,17 @@
+TABLE 16
+2026	Change	2025	Change	2024
+iPhone	$	254,098	21	%	$	209,586	4	%	$	201,183
+Mac	37,929	13	%	33,708	12	%	29,984
+iPad	27,929	—	%	28,023	5	%	26,694
+Wearables, Home and Accessories	35,577	—	%	35,686	(4)	%	37,005
+Services (1)	123,301	13	%	109,158	14	%	96,169
+Total net sales	$	478,834	15	%	$	416,161	6	%	$	391,035
+TABLE 28
+2026	2025	2024
+iPhone	$	254,098	$	209,586	$	201,183
+Mac	37,929	33,708	29,984
+iPad	27,929	28,023	26,694
+Wearables, Home and Accessories	35,577	35,686	37,005
+Services (1)	123,301	109,158	96,169
+Total net sales	$	478,834	$	416,161	$	391,035
+Portion of total net sales that was included in deferred revenue as of the beginning of the period	$	8,717	$	8,229	$	7,728

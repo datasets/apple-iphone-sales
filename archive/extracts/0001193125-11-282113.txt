@@ -1,0 +1,39 @@
+TABLE 19
+2011	Change	2010	Change	2009
+Net Sales by Operating Segment:
+Americas net sales	$	38,315	56%	$	24,498	29%	$	18,981
+Europe net sales	27,778	49%	18,692	58%	11,810
+Japan net sales	5,437	37%	3,981	75%	2,279
+Asia-Pacific net sales	22,592	174%	8,256	160%	3,179
+Retail net sales	14,127	44%	9,798	47%	6,656
+Total net sales	$	108,249	66%	$	65,225	52%	$	42,905
+Net Sales by Product:
+Desktops (a)	$	6,439	4%	$	6,201	43%	$	4,324
+Portables (b)	15,344	36%	11,278	18%	9,535
+Total Mac net sales	21,783	25%	17,479	26%	13,859
+iPod	7,453	(10)%	8,274	2%	8,091
+Other music related products and services (c)	6,314	28%	4,948	23%	4,036
+iPhone and related products and services (d)	47,057	87%	25,179	93%	13,033
+iPad and related products and services (e)	20,358	311%	4,958	NM	0
+Peripherals and other hardware (f)	2,330	28%	1,814	23%	1,475
+Software, service and other sales (g)	2,954	15%	2,573	7%	2,411
+Total net sales	$	108,249	66%	$	65,225	52%	$	42,905
+Unit Sales by Product:
+Desktops (a)	4,669	1%	4,627	45%	3,182
+Portables (b)	12,066	34%	9,035	25%	7,214
+Total Mac unit sales	16,735	22%	13,662	31%	10,396
+iPod unit sales	42,620	(15)%	50,312	(7)%	54,132
+iPhone units sold	72,293	81%	39,989	93%	20,731
+iPad units sold	32,394	334%	7,458	NM	0
+TABLE 84
+2011	2010	2009
+Desktops (a)	$	6,439	$	6,201	$	4,324
+Portables (b)	15,344	11,278	9,535
+Total Mac net sales	21,783	17,479	13,859
+iPod	7,453	8,274	8,091
+Other music related products and services (c)	6,314	4,948	4,036
+iPhone and related products and services (d)	47,057	25,179	13,033
+iPad and related products and services (e)	20,358	4,958	0
+Peripherals and other hardware (f)	2,330	1,814	1,475
+Software, service and other net sales (g)	2,954	2,573	2,411
+Total net sales	$	108,249	$	65,225	$	42,905

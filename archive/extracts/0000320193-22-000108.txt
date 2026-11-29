@@ -1,0 +1,17 @@
+TABLE 15
+2022	Change	2021	Change	2020
+Net sales by category:
+iPhone (1)	$	205,489	7	%	$	191,973	39	%	$	137,781
+Mac (1)	40,177	14	%	35,190	23	%	28,622
+iPad (1)	29,292	(8)	%	31,862	34	%	23,724
+Wearables, Home and Accessories (1)(2)	41,241	7	%	38,367	25	%	30,620
+Services (3)	78,129	14	%	68,425	27	%	53,768
+Total net sales	$	394,328	8	%	$	365,817	33	%	$	274,515
+TABLE 29
+2022	2021	2020
+iPhone (1)	$	205,489	$	191,973	$	137,781
+Mac (1)	40,177	35,190	28,622
+iPad (1)	29,292	31,862	23,724
+Wearables, Home and Accessories (1)(2)	41,241	38,367	30,620
+Services (3)	78,129	68,425	53,768
+Total net sales (4)	$	394,328	$	365,817	$	274,515

@@ -1,0 +1,29 @@
+TABLE 38
+September	September	September	September	September	September
+Three Months Ended	Nine Months Ended
+June 25, 2011	June 26, 2010	Change	June 25, 2011	June 26, 2010	Change
+Net Sales by Operating Segment:
+Americas net sales	$	10,126	$	6,227	63%	$	28,667	$	17,312	66%
+Europe net sales	7,098	4,160	71%	20,381	13,234	54%
+Japan net sales	1,510	910	66%	4,326	2,580	68%
+Asia-Pacific net sales	6,332	1,825	247%	16,062	5,524	191%
+Retail net sales	3,505	2,578	36%	10,543	6,232	69%
+Total net sales	$	28,571	$	15,700	82%	$	79,979	$	44,882	78%
+Net Sales by Product:
+Desktops (a)	$	1,580	$	1,301	21%	$	4,752	$	4,525	5%
+Portables (b)	3,525	3,098	14%	10,759	8,084	33%
+Total Mac net sales	5,105	4,399	16%	15,511	12,609	23%
+iPod	1,325	1,545	(14)%	6,350	6,797	(7)%
+Other music related products and services (c)	1,571	1,214	29%	4,636	3,705	25%
+iPhone and related products and services (d)	13,311	5,334	150%	36,077	16,357	121%
+iPad and related products and services (e)	6,046	2,166	179%	13,490	2,166	523%
+Peripherals and other hardware (f)	517	396	31%	1,690	1,337	26%
+Software, service and other sales (g)	696	646	8%	2,225	1,911	16%
+Total net sales	$	28,571	$	15,700	82%	$	79,979	$	44,882	78%
+Unit Sales by Product:
+Desktops (a)	1,155	1,004	15%	3,391	3,385	0%
+Portables (b)	2,792	2,468	13%	8,450	6,392	32%
+Total Mac unit sales	3,947	3,472	14%	11,841	9,777	21%
+iPod unit sales	7,535	9,406	(20)%	35,998	41,261	(13)%
+iPhone unit sales	20,338	8,398	142%	55,220	25,887	113%
+iPad unit sales	9,246	3,270	183%	21,271	3,270	550%

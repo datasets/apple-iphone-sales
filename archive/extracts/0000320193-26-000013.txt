@@ -1,0 +1,19 @@
+TABLE 18
+Three Months Ended	Six Months Ended
+March 28, 2026	March 29, 2025	March 28, 2026	March 29, 2025
+iPhone®	$	56,994	$	46,841	$	142,263	$	115,979
+Mac®	8,399	7,949	16,785	16,936
+iPad®	6,914	6,402	15,509	14,490
+Wearables, Home and Accessories	7,901	7,522	19,394	19,269
+Services	30,976	26,645	60,989	52,985
+Total net sales	$	111,184	$	95,359	$	254,940	$	219,659
+Portion of total net sales that was included in deferred revenue as of the beginning of the period	$	3,987	$	3,672	$	5,834	$	5,440
+TABLE 32
+Three Months Ended	Six Months Ended
+March 28, 2026	March 29, 2025	Change	March 28, 2026	March 29, 2025	Change
+iPhone	$	56,994	$	46,841	22	%	$	142,263	$	115,979	23	%
+Mac	8,399	7,949	6	%	16,785	16,936	(1)	%
+iPad	6,914	6,402	8	%	15,509	14,490	7	%
+Wearables, Home and Accessories	7,901	7,522	5	%	19,394	19,269	1	%
+Services	30,976	26,645	16	%	60,989	52,985	15	%
+Total net sales	$	111,184	$	95,359	17	%	$	254,940	$	219,659	16	%

@@ -1,0 +1,35 @@
+TABLE 24
+Three Months Ended	Nine Months Ended
+6/30/07	7/1/06	Change	6/30/07	7/1/06	Change
+Net Sales by Operating Segment (a):
+Americas net sales	$	2,680	$	2,213	21	%	$	8,668	$	7,067	23	%
+Europe net sales	1,160	900	29	%	4,121	3,108	33	%
+Japan net sales	258	259	—	827	925	-11	%
+Retail net sales	915	688	33	%	2,864	2,362	21	%
+Other Segments net sales (b)	397	310	28	%	1,309	1,016	29	%
+Total net sales	$	5,410	$	4,370	24	%	$	17,789	$	14,478	23	%
+Unit Sales by Operating Segment:
+Americas Macintosh unit sales	824	642	28	%	2,054	1,651	24	%
+Europe Macintosh unit sales	393	301	31	%	1,317	1,004	31	%
+Japan Macintosh unit sales	81	79	3	%	230	242	-5	%
+Retail Macintosh unit sales	330	216	53	%	913	563	62	%
+Other Segments Macintosh unit sales (b)	136	89	53	%	373	233	60	%
+Total Macintosh unit sales	1,764	1,327	33	%	4,887	3,693	32	%
+Net Sales by Product:
+Desktops (c)	$	956	$	705	36	%	$	2,825	$	2,450	15	%
+Portables (d)	1,577	1,161	36	%	4,386	2,712	62	%
+Total Macintosh net sales	2,533	1,866	36	%	7,211	5,162	40	%
+iPod	1,570	1,497	5	%	6,686	6,117	9	%
+Other music related products and services (e)	608	457	33	%	1,895	1,433	32	%
+iPhone and related products and services (f)	5	—	NM	5	—	NM
+Peripherals and other hardware (g)	308	236	31	%	914	803	14	%
+Software, service, and other sales (h)	386	314	23	%	1,078	963	12	%
+Total net sales	$	5,410	$	4,370	24	%	$	17,789	$	14,478	23	%
+Unit Sales by Product:
+Desktops (c)	634	529	20	%	1,897	1,810	5	%
+Portables (d)	1,130	798	42	%	2,990	1,883	59	%
+Total Macintosh unit sales	1,764	1,327	33	%	4,887	3,693	32	%
+iPod unit sales	9,815	8,111	21	%	41,430	30,680	35	%
+iPhone unit sales	270	—	NM	270	—	NM
+Net sales per Macintosh unit sold (i)	$	1,436	$	1,406	2	%	$	1,476	$	1,398	6	%
+Net sales per iPod unit sold (j)	$	160	$	185	-14	%	$	161	$	199	-19	%

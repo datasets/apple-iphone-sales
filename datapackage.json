@@ -1,0 +1,412 @@
+{
+  "name": "apple-iphone-sales",
+  "title": "Apple iPhone Sales: Units FY2007-FY2018 and Net Sales FY2007-FY2026",
+  "description": "Apple's iPhone net sales by fiscal year and quarter from FY2007 to FY2026, and iPhone units sold from FY2007 to FY2018 (a closed series: Apple stopped reporting units after FY2018), taken from the tables in Apple's 10-K and 10-Q filings on SEC EDGAR. Each row gives the latest figure, keeps the first-reported figure alongside, and cites the filing's accession number and document URL. Updated quarterly from SEC EDGAR.",
+  "version": "1.0.0",
+  "status": "monitored",
+  "homepage": "https://github.com/datasets/apple-iphone-sales",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain factual sales figures. Source: Apple Inc., via SEC EDGAR. This label does not assert that Apple's complete filings are public domain. Sales and unit figures are facts, which US copyright does not protect, and the SEC says \"Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC's permission. Please consider appropriate citation to the SEC as the source.\"",
+      "path": "https://www.sec.gov/about/privacy-information"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Inc. filings on SEC EDGAR (CIK 0000320193): 10-K, 10-K/A and 10-Q",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193"
+    },
+    {
+      "title": "SEC EDGAR submissions API (filing list used to find the filings)",
+      "path": "https://data.sec.gov/submissions/CIK0000320193.json"
+    }
+  ],
+  "keywords": [
+    "apple",
+    "iphone",
+    "smartphones",
+    "sales",
+    "revenue",
+    "sec",
+    "edgar",
+    "company data"
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "name": "iphone-annual",
+      "path": "data/iphone-annual.csv",
+      "title": "iPhone net sales and units by Apple fiscal year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per fiscal year and measure: the figure in the latest 10-K that reports that year, with the first-reported figure alongside. Net sales FY2007-FY2026; units FY2007-FY2018 (closed series).",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year (52 or 53 weeks ending on the last Saturday of September)."
+          },
+          {
+            "name": "fiscal_year_end",
+            "type": "date",
+            "description": "Last day of the fiscal year."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "net_sales",
+                "units_sold"
+              ]
+            },
+            "description": "net_sales: iPhone net sales as Apple reports them (to FY2010 'iPhone and related products and services', including iPhone accessories; accessories excluded from the FY2013 presentation; from the FY2019 presentation, the deferred value of bundled Maps, Siri and free iCloud services excluded). units_sold: iPhone units sold, reported to FY2018 only."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Figure in the latest 10-K reporting the year, in the unit given."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "USD millions",
+                "thousands of units"
+              ]
+            },
+            "description": "USD millions for net_sales; thousands of units for units_sold."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "The row label in that filing's table."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number of the filing the value comes from."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "format": "uri",
+            "description": "URL of the filing's primary document on EDGAR."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Form type of that filing (10-K, 10-K/A or 10-Q)."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date that filing was filed with the SEC."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "integer",
+            "description": "The figure as first reported (before any restatement)."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number of the filing that first reported the figure."
+          },
+          {
+            "name": "restated",
+            "type": "boolean",
+            "description": "true if value differs from first_reported_value."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Launch year, 53-week years, end of the units series, restatements and basis breaks."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year",
+          "measure"
+        ]
+      }
+    },
+    {
+      "name": "iphone-quarterly",
+      "path": "data/iphone-quarterly.csv",
+      "title": "iPhone net sales and units by Apple fiscal quarter",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per fiscal quarter and measure. Q1-Q3 from the 10-Qs (latest figure, first-reported alongside); Q4 derived as the fiscal-year figure minus Q1-Q3, on one reporting basis. Net sales Q3 FY2007-Q4 FY2026; units Q3 FY2007-Q4 FY2018.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year."
+          },
+          {
+            "name": "fiscal_quarter",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Q1",
+                "Q2",
+                "Q3",
+                "Q4"
+              ]
+            },
+            "description": "Fiscal quarter: Q1 ends in late December (or the first days of January), Q4 at the fiscal year end."
+          },
+          {
+            "name": "quarter_end",
+            "type": "date",
+            "description": "Last day of the quarter."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "net_sales",
+                "units_sold"
+              ]
+            },
+            "description": "net_sales: iPhone net sales as Apple reports them (to FY2010 'iPhone and related products and services', including iPhone accessories; accessories excluded from the FY2013 presentation; from the FY2019 presentation, the deferred value of bundled Maps, Siri and free iCloud services excluded). units_sold: iPhone units sold, reported to FY2018 only."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Three-month figure, in the unit given. Q1-Q3: the latest 10-Q reporting the quarter (its own 10-Q, or the next year's as the comparison). Q4: derived."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "USD millions",
+                "thousands of units"
+              ]
+            },
+            "description": "USD millions for net_sales; thousands of units for units_sold."
+          },
+          {
+            "name": "derived",
+            "type": "boolean",
+            "description": "true for Q4: fiscal-year figure (10-K) minus Q1-Q3 (10-Qs). Apple does not report Q4 on its own."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number of the filing the value comes from."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "format": "uri",
+            "description": "URL of the filing's primary document on EDGAR."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Form type of that filing (10-K, 10-K/A or 10-Q)."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date that filing was filed with the SEC."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "integer",
+            "description": "The figure as first reported (before any restatement)."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number of the filing that first reported the figure."
+          },
+          {
+            "name": "restated",
+            "type": "boolean",
+            "description": "true if value differs from first_reported_value."
+          },
+          {
+            "name": "sums_to_annual",
+            "type": "boolean",
+            "description": "true if the four quarters of the fiscal year sum to value in iphone-annual.csv. false where Apple restated the fiscal year but not its quarters: those quarters stay on the basis first reported and sum to the first-reported annual figure. Empty for a year whose 10-K is not yet filed."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Launch quarter, 14-week quarters, derivation, reporting basis."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year",
+          "fiscal_quarter",
+          "measure"
+        ]
+      }
+    },
+    {
+      "name": "iphone-all-reported",
+      "path": "data/iphone-all-reported.csv",
+      "title": "Every iPhone figure in every Apple 10-K and 10-Q (audit)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Audit file: every iPhone net sales and units figure in every 10-K, 10-K/A and 10-Q since July 2007, including the earlier-year comparisons and year-to-date figures. The same period appears once for each filing that reports it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year the figure is for."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "FY",
+                "Q1",
+                "Q2",
+                "Q3",
+                "Q1-Q2",
+                "Q1-Q3"
+              ]
+            },
+            "description": "FY: fiscal year; Q1-Q3: three months; Q1-Q2 and Q1-Q3: year to date."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "net_sales",
+                "units_sold"
+              ]
+            },
+            "description": "net_sales: iPhone net sales as Apple reports them (to FY2010 'iPhone and related products and services', including iPhone accessories; accessories excluded from the FY2013 presentation; from the FY2019 presentation, the deferred value of bundled Maps, Siri and free iCloud services excluded). units_sold: iPhone units sold, reported to FY2018 only."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Figure as reported in this filing."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "USD millions",
+                "thousands of units"
+              ]
+            },
+            "description": "USD millions for net_sales; thousands of units for units_sold."
+          },
+          {
+            "name": "column",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "current",
+                "earlier year",
+                "year earlier"
+              ]
+            },
+            "description": "current: the filing's own period; earlier year: one of the two earlier years in a 10-K; year earlier: the same period a year before, in a 10-Q."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "The row label in the filing's table."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Form type."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Filing date."
+          },
+          {
+            "name": "period_of_filing",
+            "type": "date",
+            "description": "Period end of the filing (fiscal year or quarter end)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$",
+              "required": true
+            },
+            "description": "SEC accession number."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "format": "uri",
+            "description": "URL of the primary document on EDGAR."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year",
+          "period",
+          "measure",
+          "accession"
+        ]
+      }
+    }
+  ]
+}

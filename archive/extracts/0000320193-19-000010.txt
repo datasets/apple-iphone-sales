@@ -1,0 +1,19 @@
+TABLE 17
+Three Months Ended
+December 29, 2018	December 30, 2017
+iPhone (1)	$	51,982	$	61,104
+Mac (1)	7,416	6,824
+iPad (1)	6,729	5,755
+Wearables, Home and Accessories (1)(2)	7,308	5,481
+Services (3)	10,875	9,129
+Total net sales (4)	$	84,310	$	88,293
+TABLE 49
+Three Months Ended
+December 29, 2018	December 30, 2017	Change
+Net sales by category:
+iPhone (1)	$	51,982	$	61,104	(15	)%
+Mac (1)	7,416	6,824	9	%
+iPad (1)	6,729	5,755	17	%
+Wearables, Home and Accessories (1)(2)	7,308	5,481	33	%
+Services (3)	10,875	9,129	19	%
+Total net sales	$	84,310	$	88,293	(5	)%

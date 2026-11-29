@@ -1,0 +1,19 @@
+TABLE 18
+Three Months Ended
+December 27, 2025	December 28, 2024
+iPhone®	$	85,269	$	69,138
+Mac®	8,386	8,987
+iPad®	8,595	8,088
+Wearables, Home and Accessories	11,493	11,747
+Services	30,013	26,340
+Total net sales	$	143,756	$	124,300
+Portion of total net sales that was included in deferred revenue as of the beginning of the period	$	4,050	$	3,690
+TABLE 31
+Three Months Ended
+December 27, 2025	December 28, 2024	Change
+iPhone	$	85,269	$	69,138	23	%
+Mac	8,386	8,987	(7)	%
+iPad	8,595	8,088	6	%
+Wearables, Home and Accessories	11,493	11,747	(2)	%
+Services	30,013	26,340	14	%
+Total net sales	$	143,756	$	124,300	16	%

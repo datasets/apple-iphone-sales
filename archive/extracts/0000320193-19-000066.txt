@@ -1,0 +1,19 @@
+TABLE 17
+Three Months Ended	Six Months Ended
+March 30, 2019	March 31, 2018	March 30, 2019	March 31, 2018
+iPhone (1)	$	31,051	$	37,559	$	83,033	$	98,663
+Mac (1)	5,513	5,776	12,929	12,600
+iPad (1)	4,872	4,008	11,601	9,763
+Wearables, Home and Accessories (1)(2)	5,129	3,944	12,437	9,425
+Services (3)	11,450	9,850	22,325	18,979
+Total net sales (4)	$	58,015	$	61,137	$	142,325	$	149,430
+TABLE 58
+Three Months Ended	Six Months Ended
+March 30, 2019	March 31, 2018	Change	March 30, 2019	March 31, 2018	Change
+Net sales by category:
+iPhone (1)	$	31,051	$	37,559	(17	)%	$	83,033	$	98,663	(16	)%
+Mac (1)	5,513	5,776	(5	)%	12,929	12,600	3	%
+iPad (1)	4,872	4,008	22	%	11,601	9,763	19	%
+Wearables, Home and Accessories (1)(2)	5,129	3,944	30	%	12,437	9,425	32	%
+Services (3)	11,450	9,850	16	%	22,325	18,979	18	%
+Total net sales	$	58,015	$	61,137	(5	)%	$	142,325	$	149,430	(5	)%

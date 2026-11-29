@@ -1,0 +1,46 @@
+TABLE 12
+2008	Change	2007	Change	2006
+Net Sales by Operating Segment:
+Americas net sales	$	14,573	26	%	$	11,596	23	%	$	9,415
+Europe net sales	7,622	40	%	5,460	33	%	4,096
+Japan net sales	1,509	39	%	1,082	(11	)%	1,211
+Retail net sales	6,315	53	%	4,115	27	%	3,246
+Other Segments net sales (a)	2,460	40	%	1,753	30	%	1,347
+Total net sales	$	32,479	35	%	$	24,006	24	%	$	19,315
+Unit Sales by Operating Segment:
+Americas Mac unit sales	3,980	32	%	3,019	24	%	2,432
+Europe Mac unit sales	2,519	39	%	1,816	35	%	1,346
+Japan Mac unit sales	389	29	%	302	(1	)%	304
+Retail Mac unit sales	2,034	47	%	1,386	56	%	886
+Other Segments Mac unit sales (a)	793	50	%	528	58	%	335
+Total Mac unit sales	9,715	38	%	7,051	33	%	5,303
+Net Sales by Product:
+Desktops (b)	$	5,603	39	%	$	4,020	21	%	$	3,319
+Portables (c)	8,673	38	%	6,294	55	%	4,056
+Total Mac net sales	14,276	38	%	10,314	40	%	7,375
+iPod	9,153	10	%	8,305	8	%	7,676
+Other music related products and services (d)	3,340	34	%	2,496	32	%	1,885
+iPhone and related products and services (e)	1,844	N	M	123	N	M	—
+Peripherals and other hardware (f)	1,659	32	%	1,260	15	%	1,100
+Software, service, and other sales (g)	2,207	46	%	1,508	18	%	1,279
+Total net sales	$	32,479	35	%	$	24,006	24	%	$	19,315
+Unit Sales by Product:
+Desktops (b)	3,712	37	%	2,714	12	%	2,434
+Portables (c)	6,003	38	%	4,337	51	%	2,869
+Total Mac unit sales	9,715	38	%	7,051	33	%	5,303
+Net sales per Mac unit sold (h)	$	1,469	—	%	$	1,463	5	%	$	1,391
+iPod unit sales	54,828	6	%	51,630	31	%	39,409
+Net sales per iPod unit sold (i)	$	167	4	%	$	161	(17	)%	$	195
+iPhone unit sales	11,627	N	M	1,389	N	M	—
+TABLE 74
+2008	2007	2006
+Net sales:
+Desktops (a)	$	5,603	$	4,020	$	3,319
+Portables (b)	8,673	6,294	4,056
+Total Mac net sales	14,276	10,314	7,375
+iPod	9,153	8,305	7,676
+Other music related products and services (c)	3,340	2,496	1,885
+iPhone and related products and services (d)	1,844	123	—
+Peripherals and other hardware (e)	1,659	1,260	1,100
+Software, service, and other net sales (f)	2,207	1,508	1,279
+Total net sales	$	32,479	$	24,006	$	19,315

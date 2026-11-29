@@ -1,0 +1,39 @@
+# Refetches Apple's 10-K and 10-Q filings from SEC EDGAR and rebuilds the CSVs.
+# Apple files its 10-Qs in late January, early May and late July/early August, and its
+# 10-K in late October/early November, so this runs on the 10th of February, May, August
+# and November and commits only when the data changed. The refresh cadence declared in
+# datapackage.json is quarterly.
+# EDGAR requests send the User-Agent in scripts/fetch.mjs (SEC requires a contact email).
+name: update
+on:
+  schedule:
+    - cron: "17 14 10 2,5,8,11 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch Apple filings from SEC EDGAR
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "iPhone data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Update Apple iPhone sales from SEC EDGAR ($(date -u +%Y-%m-%d))"
+          git push

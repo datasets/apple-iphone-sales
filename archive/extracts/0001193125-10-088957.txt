@@ -1,0 +1,35 @@
+TABLE 42
+Three Months Ended	Six Months Ended
+March 27, 2010	March 28, 2009	Change	March 27, 2010	March 28, 2009	Change
+Net Sales by Operating Segment:
+Americas net sales	$	4,993	$	3,970	26%	$	11,085	$	9,271	20%
+Europe net sales	4,050	2,485	63%	9,074	6,070	49%
+Japan net sales	887	587	51%	1,670	1,085	54%
+Asia-Pacific net sales	1,886	665	184%	3,699	1,415	161%
+Retail net sales	1,683	1,377	22%	3,654	3,123	17%
+Total net sales	$	13,499	$	9,084	49%	$	29,182	$	20,964	39%
+Unit Sales by Operating Segment:
+Americas Mac unit sales	971	809	20%	2,158	1,721	25%
+Europe Mac unit sales	899	658	37%	1,967	1,453	35%
+Japan Mac unit sales	129	109	18%	234	208	13%
+Asia-Pacific Mac unit sales	338	202	67%	651	405	61%
+Retail Mac unit sales	606	438	38%	1,295	953	36%
+Total Mac unit sales	2,943	2,216	33%	6,305	4,740	33%
+Net Sales by Product:
+Desktops (a)	$	1,532	$	1,056	45%	$	3,224	$	2,101	53%
+Portables (b)	2,228	1,904	17%	4,986	4,424	13%
+Total Mac net sales	3,760	2,960	27%	8,210	6,525	26%
+iPod	1,861	1,665	12%	5,252	5,036	4%
+Other music related products and services (c)	1,327	1,049	27%	2,491	2,060	21%
+iPhone and related products and services (d)	5,445	2,427	124%	11,023	5,367	105%
+Peripherals and other hardware (e)	472	357	32%	941	744	26%
+Software, service and other sales (f)	634	626	1%	1,265	1,232	3%
+Total net sales	$	13,499	$	9,084	49%	$	29,182	$	20,964	39%
+Unit Sales by Product:
+Desktops (a)	1,147	818	40%	2,381	1,546	54%
+Portables (b)	1,796	1,398	28%	3,924	3,194	23%
+Total Mac unit sales	2,943	2,216	33%	6,305	4,740	33%
+Net sales per Mac unit sold (g)	$	1,278	$	1,336	(4%)	$	1,302	$	1,377	(5%)
+iPod unit sales	10,885	11,013	(1%)	31,855	33,740	(6%)
+Net sales per iPod unit sold (h)	$	171	$	151	13%	$	165	$	149	11%
+iPhone unit sales	8,752	3,793	131%	17,489	8,156	114%

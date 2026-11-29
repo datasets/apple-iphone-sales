@@ -1,0 +1,24 @@
+TABLE 40
+Three Months Ended
+December 28, 2013	December 29, 2012	Change
+Net Sales by Operating Segment:
+Americas	$	20,098	$	20,341	(1)%
+Europe	13,073	12,464	5%
+Greater China (a)	8,844	6,830	29%
+Japan	4,948	4,443	11%
+Rest of Asia Pacific	3,633	3,993	(9)%
+Retail	6,998	6,441	9%
+Total net sales	$	57,594	$	54,512	6%
+Net Sales by Product:
+iPhone (b)	$	32,498	$	30,660	6%
+iPad (b)	11,468	10,674	7%
+Mac (b)	6,395	5,519	16%
+iPod (b)	973	2,143	(55)%
+iTunes, Software and Services (c)	4,397	3,687	19%
+Accessories (d)	1,863	1,829	2%
+Total net sales	$	57,594	$	54,512	6%
+Unit Sales by Product:
+iPhone	51,025	47,789	7%
+iPad	26,035	22,860	14%
+Mac	4,837	4,061	19%
+iPod	6,049	12,679	(52)%
