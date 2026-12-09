@@ -25,6 +25,33 @@ Total Mac unit sales	16,735	22%	13,662	31%	10,396
 iPod unit sales	42,620	(15)%	50,312	(7)%	54,132
 iPhone units sold	72,293	81%	39,989	93%	20,731
 iPad units sold	32,394	334%	7,458	NM	0
+TABLE 77
+2011	2010	2009
+Americas:
+Net sales	$	38,315	$	24,498	$	18,981
+Operating income	$	13,538	$	7,590	$	6,658
+Depreciation, amortization and accretion	$	15	$	12	$	12
+Segment assets (a)	$	3,807	$	2,809	$	1,896
+Europe:
+Net sales	$	27,778	$	18,692	$	11,810
+Operating income	$	11,528	$	7,524	$	4,296
+Depreciation, amortization and accretion	$	9	$	9	$	7
+Segment assets	$	2,985	$	1,926	$	1,352
+Japan:
+Net sales	$	5,437	$	3,981	$	2,279
+Operating income	$	2,481	$	1,846	$	961
+Depreciation, amortization and accretion	$	3	$	3	$	2
+Segment assets	$	804	$	991	$	483
+Asia-Pacific:
+Net sales	$	22,592	$	8,256	$	3,179
+Operating income	$	9,587	$	3,647	$	1,100
+Depreciation, amortization and accretion	$	3	$	3	$	3
+Segment assets	$	1,913	$	1,622	$	529
+Retail:
+Net sales	$	14,127	$	9,798	$	6,656
+Operating income	$	3,344	$	2,364	$	1,677
+Depreciation, amortization and accretion (b)	$	223	$	163	$	146
+Segment assets (b)	$	2,940	$	1,829	$	1,344
 TABLE 84
 2011	2010	2009
 Desktops (a)	$	6,439	$	6,201	$	4,324

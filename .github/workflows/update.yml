@@ -25,9 +25,10 @@ jobs:
       - name: Fetch Apple filings from SEC EDGAR
         run: node scripts/fetch.mjs
       - name: Build CSVs
-        run: node scripts/build.mjs
+        run: |
+          node scripts/build.mjs
+          node scripts/build-mix.mjs
       - uses: datasets/datapressr/.github/actions/data-gate@main
-
       - name: Commit if the data changed
         run: |
           if git diff --quiet -- data/; then

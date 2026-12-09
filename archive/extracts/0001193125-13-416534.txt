@@ -21,6 +21,38 @@ iPhone	150,257	20%	125,046	73%	72,293
 iPad	71,033	22%	58,310	80%	32,394
 Mac	16,341	(10)%	18,158	9%	16,735
 iPod	26,379	(25)%	35,165	(17)%	42,620
+TABLE 85
+2013	2012	2011
+Americas:
+Net sales	$	62,739	$	57,512	$	38,315
+Operating income	$	22,817	$	23,414	$	13,111
+Europe:
+Net sales	$	37,883	$	36,323	$	27,778
+Operating income	$	13,025	$	14,869	$	11,209
+Greater China:
+Net sales	$	25,417	$	22,533	$	12,690
+Operating income	$	8,541	$	9,843	$	5,246
+Japan:
+Net sales	$	13,462	$	10,571	$	5,437
+Operating income	$	6,819	$	5,861	$	2,415
+Rest of Asia Pacific:
+Net sales	$	11,181	$	10,741	$	9,902
+Operating income	$	3,753	$	4,253	$	4,004
+Retail:
+Net sales	$	20,228	$	18,828	$	14,127
+Operating income	$	4,025	$	4,613	$	3,075
+TABLE 87
+2013	2012
+Segment assets:
+Americas	$	5,653	$	5,525
+Europe	3,134	3,095
+Greater China	2,943	1,321
+Japan	2,932	1,698
+Rest of Asia-Pacific	923	913
+Retail	3,329	2,725
+Total segment assets	18,914	15,277
+Corporate assets	188,086	160,787
+Total assets	$	207,000	$	176,064
 TABLE 90
 2013	2012	2011
 Net Sales by Product:

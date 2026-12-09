@@ -1,3 +1,11 @@
+TABLE 15
+2026	Change	2025	Change	2024
+Americas	$	198,083	11	%	$	178,353	7	%	$	167,045
+Europe	127,604	15	%	111,032	10	%	101,328
+Greater China	82,378	28	%	64,377	(4)	%	66,952
+Japan	30,908	8	%	28,703	15	%	25,052
+Rest of Asia Pacific	39,861	18	%	33,696	10	%	30,658
+Total net sales	$	478,834	15	%	$	416,161	6	%	$	391,035
 TABLE 16
 2026	Change	2025	Change	2024
 iPhone	$	254,098	21	%	$	209,586	4	%	$	201,183
@@ -15,3 +23,30 @@ Wearables, Home and Accessories	35,577	35,686	37,005
 Services (1)	123,301	109,158	96,169
 Total net sales	$	478,834	$	416,161	$	391,035
 Portion of total net sales that was included in deferred revenue as of the beginning of the period	$	8,717	$	8,229	$	7,728
+TABLE 55
+2026
+Americas	Europe	GreaterChina	Japan	Rest of Asia Pacific	Corporate	Total
+Net sales	$	198,083	$	127,604	$	82,378	$	30,908	$	39,861	$	—	$	478,834
+Cost of sales	(101,321)	(64,387)	(44,362)	(15,203)	(19,959)	—	(245,232)
+Research and development	—	—	—	—	—	(45,765)	(45,765)
+Selling and marketing	(10,754)	(5,119)	(2,690)	(1,055)	(1,516)	—	(21,134)
+General and administrative	—	—	—	—	—	(8,640)	(8,640)
+Operating income/(loss)	$	86,008	$	58,098	$	35,326	$	14,650	$	18,386	$	(54,405)	$	158,063
+TABLE 56
+2025
+Americas	Europe	GreaterChina	Japan	Rest of Asia Pacific	Corporate	Total
+Net sales	$	178,353	$	111,032	$	64,377	$	28,703	$	33,696	$	—	$	416,161
+Cost of sales	(95,699)	(58,617)	(35,141)	(13,779)	(17,724)	—	(220,960)
+Research and development	—	—	—	—	—	(34,550)	(34,550)
+Selling and marketing	(10,174)	(4,676)	(2,319)	(969)	(1,386)	—	(19,524)
+General and administrative	—	—	—	—	—	(8,077)	(8,077)
+Operating income/(loss)	$	72,480	$	47,739	$	26,917	$	13,955	$	14,586	$	(42,627)	$	133,050
+TABLE 57
+2024
+Americas	Europe	GreaterChina	Japan	Rest of Asia Pacific	Corporate	Total
+Net sales	$	167,045	$	101,328	$	66,952	$	25,052	$	30,658	$	—	$	391,035
+Cost of sales	(89,587)	(55,197)	(37,519)	(11,744)	(16,305)	—	(210,352)
+Research and development	—	—	—	—	—	(31,370)	(31,370)
+Selling and marketing	(9,802)	(4,341)	(2,351)	(854)	(1,291)	—	(18,639)
+General and administrative	—	—	—	—	—	(7,458)	(7,458)
+Operating income/(loss)	$	67,656	$	41,790	$	27,082	$	12,454	$	13,062	$	(38,828)	$	123,216

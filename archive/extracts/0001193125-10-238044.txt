@@ -34,6 +34,33 @@ iPod unit sales	50,312	(7)%	54,132	(1)%	54,828
 Net sales per iPod unit sold (h)	$	164	10%	$	149	(11)%	$	167
 iPhone units sold	39,989	93%	20,731	78%	11,627
 iPad units sold	7,458	NM	0	NM	0
+TABLE 85
+2010	2009	2008
+Americas:
+Net sales	$	24,498	$	18,981	$	16,552
+Operating income	$	7,590	$	6,658	$	4,901
+Depreciation, amortization and accretion	$	12	$	12	$	10
+Segment assets (a)	$	2,809	$	1,896	$	1,693
+Europe:
+Net sales	$	18,692	$	11,810	$	9,233
+Operating income	$	7,524	$	4,296	$	3,022
+Depreciation, amortization and accretion	$	9	$	7	$	6
+Segment assets	$	1,926	$	1,352	$	1,069
+Japan:
+Net sales	$	3,981	$	2,279	$	1,728
+Operating income	$	1,846	$	961	$	549
+Depreciation, amortization and accretion	$	3	$	2	$	2
+Segment assets	$	991	$	483	$	272
+Asia-Pacific:
+Net sales	$	8,256	$	3,179	$	2,686
+Operating income	$	3,647	$	1,100	$	748
+Depreciation, amortization and accretion	$	3	$	3	$	3
+Segment assets	$	1,622	$	529	$	390
+Retail:
+Net sales	$	9,798	$	6,656	$	7,292
+Operating income	$	2,364	$	1,677	$	1,661
+Depreciation, amortization and accretion (b)	$	163	$	146	$	108
+Segment assets (b)	$	1,829	$	1,344	$	1,139
 TABLE 91
 2010	2009	2008
 Desktops (a)	$	6,201	$	4,324	$	5,622

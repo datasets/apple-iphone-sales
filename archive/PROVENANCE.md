@@ -1,6 +1,6 @@
 # Provenance
 
-Retrieved 2026-11-29 by `scripts/fetch.mjs` from SEC EDGAR, with 250 ms between requests (at most 4 a second; SEC's limit is 10). Publisher of the filings: Apple Inc. (CIK 0000320193), filed with the US Securities and Exchange Commission.
+Retrieved 2026-11-29 (extracts for the category and region files re-extracted from the same cached filings on 2026-12-09; every filing's sha256 is unchanged) by `scripts/fetch.mjs` from SEC EDGAR, with 250 ms between requests (at most 4 a second; SEC's limit is 10). Publisher of the filings: Apple Inc. (CIK 0000320193), filed with the US Securities and Exchange Commission.
 
 ## User-Agent
 
@@ -15,7 +15,7 @@ SEC requires a User-Agent that names a contact email and returns HTTP 403 to the
 
 ## Extracts (`extracts/<accession>.txt`)
 
-For each document, every HTML table that has a row starting "iPhone", after `TABLE n` (n is the table's position in the document), one row per line, cells separated by tabs, empty cells dropped, entities decoded (including the Windows-1252 references such as `&#151;` for an em dash in the 2007-2009 filings). These are the MD&A tables of net sales by category (earlier "by product") and unit sales by product, and the matching tables in the notes. `scripts/build.mjs` reads only these files.
+For each document, every HTML table that has a row starting "iPhone" (in 10-Ks also every table with a row starting "Americas", added on 9 December 2026 for the net sales by region tables, which have no iPhone row from the FY2019 10-K), after `TABLE n` (n is the table's position in the document), one row per line, cells separated by tabs, empty cells dropped, entities decoded (including the Windows-1252 references such as `&#151;` for an em dash in the 2007-2009 filings). These are the MD&A tables of net sales by category (earlier "by product") and unit sales by product, and the matching tables in the notes. `scripts/build.mjs` (iPhone files) and `scripts/build-mix.mjs` (Apple total, category and region files) read only these files. The category and region tables are the MD&A tables "net sales by product/category" and "net sales by operating/reportable segment"; each filing's notes tables are used as a cross-check.
 
 `sources.json` records the retrieval date, User-Agent and counts.
 

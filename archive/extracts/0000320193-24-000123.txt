@@ -1,3 +1,11 @@
+TABLE 15
+2024	Change	2023	Change	2022
+Americas	$	167,045	3	%	$	162,560	(4)	%	$	169,658
+Europe	101,328	7	%	94,294	(1)	%	95,118
+Greater China	66,952	(8)	%	72,559	(2)	%	74,200
+Japan	25,052	3	%	24,257	(7)	%	25,977
+Rest of Asia Pacific	30,658	4	%	29,615	1	%	29,375
+Total net sales	$	391,035	2	%	$	383,285	(3)	%	$	394,328
 TABLE 16
 2024	Change	2023	Change	2022
 iPhone	$	201,183	—	%	$	200,583	(2)	%	$	205,489
@@ -14,3 +22,20 @@ iPad	26,694	28,300	29,292
 Wearables, Home and Accessories	37,005	39,845	41,241
 Services (1)	96,169	85,200	78,129
 Total net sales	$	391,035	$	383,285	$	394,328
+TABLE 51
+2024	2023	2022
+Americas:
+Net sales	$	167,045	$	162,560	$	169,658
+Operating income	$	67,656	$	60,508	$	62,683
+Europe:
+Net sales	$	101,328	$	94,294	$	95,118
+Operating income	$	41,790	$	36,098	$	35,233
+Greater China:
+Net sales	$	66,952	$	72,559	$	74,200
+Operating income	$	27,082	$	30,328	$	31,153
+Japan:
+Net sales	$	25,052	$	24,257	$	25,977
+Operating income	$	12,454	$	11,888	$	12,257
+Rest of Asia Pacific:
+Net sales	$	30,658	$	29,615	$	29,375
+Operating income	$	13,062	$	12,066	$	11,569

@@ -18,6 +18,23 @@ Unit Sales by Product:
 iPhone	231,218	37%	169,219	13%	150,257
 iPad	54,856	(19)%	67,977	(4)%	71,033
 Mac	20,587	9%	18,906	16%	16,341
+TABLE 85
+2015	2014	2013
+Americas:
+Net sales	$	93,864	$	80,095	$	77,093
+Operating income	$	31,186	$	26,158	$	24,829
+Europe:
+Net sales	$	50,337	$	44,285	$	40,980
+Operating income	$	16,527	$	14,434	$	12,767
+Greater China:
+Net sales	$	58,715	$	31,853	$	27,016
+Operating income	$	23,002	$	11,039	$	8,499
+Japan:
+Net sales	$	15,706	$	15,314	$	13,782
+Operating income	$	7,617	$	6,904	$	6,668
+Rest of Asia Pacific:
+Net sales	$	15,093	$	11,248	$	12,039
+Operating income	$	5,518	$	3,674	$	3,762
 TABLE 89
 2015	2014	2013
 Net Sales by Product:

@@ -1,0 +1,21 @@
+fiscal_year,iphone_net_sales,apple_total_net_sales,iphone_share_pct,iphone_units_sold,iphone_asp_usd,derived,accession_net_sales,accession_total,note
+2007,630,24578,2.56,1389,454,true,0001193125-10-012091,0001193125-10-012091,iPhone went on sale on 29 June 2007: about three months. iPhone net sales include iPhone accessories (reported line 'iPhone and related products and services'). Net sales as restated in the January 2010 10-K/A (not the subscription accounting first reported).
+2008,6742,37491,17.98,11627,580,true,0001193125-10-238044,0001193125-10-238044,iPhone net sales include iPhone accessories (reported line 'iPhone and related products and services'). Net sales as restated in the January 2010 10-K/A (not the subscription accounting first reported).
+2009,13033,42905,30.38,20731,629,true,0001193125-11-282113,0001193125-11-282113,iPhone net sales include iPhone accessories (reported line 'iPhone and related products and services'). Net sales as restated in the January 2010 10-K/A (not the subscription accounting first reported).
+2010,25179,65225,38.60,39989,630,true,0001193125-12-444068,0001193125-12-444068,iPhone net sales include iPhone accessories (reported line 'iPhone and related products and services'). Basis break to FY2011 (accessories separate from FY2013 10-K).
+2011,45998,108249,42.49,72293,636,true,0001193125-13-416534,0001193125-13-416534,
+2012,78692,156508,50.28,125046,629,true,0001193125-14-383437,0001193125-14-383437,
+2013,91279,170910,53.41,150257,607,true,0001193125-15-356351,0001193125-15-356351,
+2014,101991,182795,55.80,169219,603,true,0001628280-16-020309,0001628280-16-020309,
+2015,155041,233715,66.34,231218,671,true,0000320193-17-000070,0000320193-17-000070,
+2016,136700,215639,63.39,211884,645,true,0000320193-18-000145,0000320193-18-000145,Basis break to FY2017 (bundled services moved to Services from the FY2019 10-K).
+2017,139337,229234,60.78,216756,643,true,0000320193-19-000119,0000320193-19-000119,"Net sales on the FY2019 10-K basis (bundled services moved to Services) but units from the FY2018 10-K, so the average selling price is about 1% below Apple's original basis."
+2018,164888,265595,62.08,217722,757,true,0000320193-20-000096,0000320193-20-000096,"Net sales on the FY2019 10-K basis (bundled services moved to Services) but units from the FY2018 10-K, so the average selling price is about 1% below Apple's original basis."
+2019,142381,260174,54.73,,,true,0000320193-21-000105,0000320193-21-000105,
+2020,137781,274515,50.19,,,true,0000320193-22-000108,0000320193-22-000108,
+2021,191973,365817,52.48,,,true,0000320193-23-000106,0000320193-23-000106,
+2022,205489,394328,52.11,,,true,0000320193-24-000123,0000320193-24-000123,
+2023,200583,383285,52.33,,,true,0000320193-25-000079,0000320193-25-000079,
+2024,201183,391035,51.45,,,true,0000320193-26-000026,0000320193-26-000026,
+2025,209586,416161,50.36,,,true,0000320193-26-000026,0000320193-26-000026,
+2026,254098,478834,53.07,,,true,0000320193-26-000026,0000320193-26-000026,

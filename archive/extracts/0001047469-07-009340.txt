@@ -32,6 +32,33 @@ Net sales per Mac unit sold (i)	$	1,463	5	%	$	1,391	1	%	$	1,384
 iPod unit sales	51,630	31	%	39,409	75	%	22,497
 Net sales per iPod unit sold (j)	$	161	(17	)%	$	195	(3	)%	$	202
 iPhone unit sales	1,389	NM	—	NM	—
+TABLE 43
+2007	2006	2005
+Americas:
+Net sales	$	11,596	$	9,415	$	6,658
+Operating income	$	2,949	$	1,899	$	970
+Depreciation, amortization, and accretion	$	9	$	6	$	6
+Segment assets (a)	$	1,497	$	896	$	705
+Europe:
+Net sales	$	5,460	$	4,096	$	3,073
+Operating income	$	1,348	$	627	$	465
+Depreciation, amortization, and accretion	$	6	$	4	$	4
+Segment assets	$	595	$	471	$	289
+Japan:
+Net sales	$	1,082	$	1,211	$	924
+Operating income	$	232	$	208	$	147
+Depreciation, amortization, and accretion	$	3	$	3	$	3
+Segment assets	$	159	$	181	$	165
+Retail:
+Net sales	$	4,115	$	3,246	$	2,278
+Operating income	$	875	$	600	$	396
+Depreciation, amortization, and accretion (b)	$	88	$	59	$	43
+Segment assets (b)	$	1,085	$	651	$	589
+Other Segments (c):
+Net sales	$	1,753	$	1,347	$	998
+Operating income	$	388	$	235	$	118
+Depreciation, amortization, and accretion	$	3	$	3	$	2
+Segment assets	$	252	$	180	$	133
 TABLE 46
 2007	2006	2005
 Net sales:

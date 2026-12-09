@@ -1,7 +1,7 @@
 {
   "name": "apple-iphone-sales",
-  "title": "Apple iPhone Sales: Units FY2007-FY2018 and Net Sales FY2007-FY2026",
-  "description": "Apple's iPhone net sales by fiscal year and quarter from FY2007 to FY2026, and iPhone units sold from FY2007 to FY2018 (a closed series: Apple stopped reporting units after FY2018), taken from the tables in Apple's 10-K and 10-Q filings on SEC EDGAR. The annual and quarterly files retain the latest available values alongside first-reported values; Q4 values are derived. The audit file preserves individual reported observations. Every row cites its source filing. Updated quarterly from SEC EDGAR.",
+  "title": "Apple iPhone Sales and Apple's Net Sales by Category and Region, FY2007-FY2026",
+  "description": "Apple's iPhone net sales by fiscal year and quarter from FY2007 to FY2026, and iPhone units sold from FY2007 to FY2018 (a closed series: Apple stopped reporting units after FY2018), with Apple's total net sales, net sales by product category and net sales by region by fiscal year, so the iPhone's share of Apple can be followed over 20 years. Taken from the tables in Apple's 10-K and 10-Q filings on SEC EDGAR. The annual files retain the latest available values alongside first-reported values; iPhone Q4 values, shares and average selling prices are derived. Audit files preserve individual reported observations. Every row cites its source filing. Updated quarterly from SEC EDGAR.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/apple-iphone-sales",
@@ -30,7 +30,10 @@
     "revenue",
     "sec",
     "edgar",
-    "company data"
+    "company data",
+    "net sales by region",
+    "greater china",
+    "product categories"
   ],
   "upkeep": {
     "mode": "living",
@@ -405,6 +408,479 @@
           "period",
           "measure",
           "accession"
+        ]
+      }
+    },
+    {
+      "name": "apple-net-sales-by-category-annual",
+      "path": "data/apple-net-sales-by-category-annual.csv",
+      "title": "Apple net sales by product category and fiscal year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per fiscal year and category as Apple reported it, FY2007-FY2026, including Total net sales: the figure in the latest 10-K that reports the year, with the first-reported figure alongside, each category's share of the total and a derived mix_group.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year (52 or 53 weeks ending on the last Saturday of September)."
+          },
+          {
+            "name": "fiscal_year_end",
+            "type": "date",
+            "description": "Last day of the fiscal year."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "iphone",
+                "mac",
+                "mac_desktops",
+                "mac_portables",
+                "ipad",
+                "ipod",
+                "other_music_related",
+                "software_service_other",
+                "peripherals_other_hardware",
+                "itunes_software_services",
+                "services",
+                "accessories",
+                "other_products",
+                "wearables_home_accessories",
+                "total"
+              ]
+            },
+            "description": "Category key. One key per row label as reported: iphone; mac (Total Mac net sales to FY2012, then Mac); mac_desktops and mac_portables (FY2007-FY2010 components of mac); ipad; ipod; other_music_related ('Other music related products and services', to FY2010); software_service_other ('Software, service and other sales', to FY2010); peripherals_other_hardware (to FY2010); itunes_software_services ('iTunes, software and services', FY2011-FY2012); accessories (FY2011-FY2012); services (from FY2013); other_products (FY2013-FY2016); wearables_home_accessories (from FY2017); total (Total net sales)."
+          },
+          {
+            "name": "row_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "category",
+                "component",
+                "total"
+              ]
+            },
+            "description": "category: a product line that adds to the total; component: a part of Mac (not added again); total: Total net sales."
+          },
+          {
+            "name": "mix_group",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "iphone",
+                "mac",
+                "ipad",
+                "services",
+                "other",
+                ""
+              ]
+            },
+            "description": "Derived grouping so the mix can be followed across relabelling: iphone, mac, ipad, services (music, software and Services lines; approximate before FY2011) or other (iPod, accessories, peripherals, Other Products, Wearables, Home and Accessories). Empty for components and totals."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "Row label from the filing, with registered-trademark symbols and trailing footnote markers removed."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Figure in the latest 10-K (or 10-K/A) that reports the year, in USD millions."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "USD millions"
+              ]
+            },
+            "description": "USD millions."
+          },
+          {
+            "name": "share_of_total_pct",
+            "type": "number",
+            "description": "Derived: value as a percentage of Apple's total net sales for the year, on the same filing's basis (two decimals)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number of the filing the value comes from."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "format": "uri",
+            "description": "URL of the filing's primary document on EDGAR."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Form type of that filing (10-K or 10-K/A)."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date that filing was filed with the SEC."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "integer",
+            "description": "The figure under the same key in the first filing that reported the year; empty where that filing used a different line."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "Accession of that first filing; empty where first_reported_value is empty."
+          },
+          {
+            "name": "restated",
+            "type": "boolean",
+            "description": "true if value differs from first_reported_value; empty where there is no first-reported figure under this key."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Restatements, relabelling and basis breaks (see README, Series notes)."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year",
+          "category"
+        ]
+      }
+    },
+    {
+      "name": "apple-net-sales-by-region-annual",
+      "path": "data/apple-net-sales-by-region-annual.csv",
+      "title": "Apple net sales by region and fiscal year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per fiscal year and geographic segment as Apple reported it, FY2007-FY2026, including Total net sales: the figure in the latest 10-K that reports the year, with the first-reported figure alongside and each region's share of the total.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year (52 or 53 weeks ending on the last Saturday of September)."
+          },
+          {
+            "name": "fiscal_year_end",
+            "type": "date",
+            "description": "Last day of the fiscal year."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "americas",
+                "europe",
+                "greater_china",
+                "japan",
+                "rest_of_asia_pacific",
+                "asia_pacific",
+                "retail",
+                "other_segments",
+                "total"
+              ]
+            },
+            "description": "Region key: americas, europe, japan, greater_china (China, Hong Kong and Taiwan; from FY2011), rest_of_asia_pacific (from FY2011), asia_pacific (FY2008-FY2010, includes Greater China), retail (Apple's own stores, a separate segment to FY2012 in the latest filings), other_segments (FY2007: Asia Pacific and FileMaker), total."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "Row label from the filing, with footnote markers removed (before FY2013 labels read 'Americas net sales' and so on)."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Figure in the latest 10-K (or 10-K/A) that reports the year, in USD millions."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "USD millions"
+              ]
+            },
+            "description": "USD millions."
+          },
+          {
+            "name": "share_of_total_pct",
+            "type": "number",
+            "description": "Derived: value as a percentage of Apple's total net sales for the year, on the same filing's basis (two decimals)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number of the filing the value comes from."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "format": "uri",
+            "description": "URL of the filing's primary document on EDGAR."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Form type of that filing (10-K or 10-K/A)."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Date that filing was filed with the SEC."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "integer",
+            "description": "The figure under the same key in the first filing that reported the year; empty where that filing used a different line."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "Accession of that first filing; empty where first_reported_value is empty."
+          },
+          {
+            "name": "restated",
+            "type": "boolean",
+            "description": "true if value differs from first_reported_value; empty where there is no first-reported figure under this key."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Segment definitions, restatements and basis breaks (see README, Series notes)."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year",
+          "region"
+        ]
+      }
+    },
+    {
+      "name": "apple-net-sales-all-reported",
+      "path": "data/apple-net-sales-all-reported.csv",
+      "title": "Every net sales by category and region figure in every Apple 10-K (audit)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Audit file: every net sales by product or category and net sales by segment figure in every 10-K and 10-K/A since FY2007, including the two earlier years each filing shows. The same year appears once for each filing that reports it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "table",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "category",
+                "region"
+              ]
+            },
+            "description": "category: net sales by product or category; region: net sales by segment."
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year the figure is for."
+          },
+          {
+            "name": "key",
+            "type": "string",
+            "constraints": {
+              "required": true
+            },
+            "description": "Category or region key (see apple-net-sales-by-category-annual.csv and apple-net-sales-by-region-annual.csv)."
+          },
+          {
+            "name": "row_type",
+            "type": "string",
+            "description": "category, component, total (categories) or region, total (regions)."
+          },
+          {
+            "name": "mix_group",
+            "type": "string",
+            "description": "Category rows only; see apple-net-sales-by-category-annual.csv."
+          },
+          {
+            "name": "label_as_reported",
+            "type": "string",
+            "description": "Row label from the filing, footnote markers removed."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Figure as reported in this filing, USD millions."
+          },
+          {
+            "name": "column",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "current",
+                "earlier year"
+              ]
+            },
+            "description": "current: the filing's own year; earlier year: one of the two earlier years."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Form type (10-K or 10-K/A)."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Filing date."
+          },
+          {
+            "name": "period_of_filing",
+            "type": "date",
+            "description": "Fiscal year end of the filing."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "SEC accession number."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "format": "uri",
+            "description": "URL of the primary document on EDGAR."
+          }
+        ],
+        "primaryKey": [
+          "table",
+          "fiscal_year",
+          "key",
+          "accession"
+        ]
+      }
+    },
+    {
+      "name": "iphone-share-of-apple-annual",
+      "path": "data/iphone-share-of-apple-annual.csv",
+      "title": "iPhone share of Apple net sales and iPhone average selling price by fiscal year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Derived: iPhone net sales as a share of Apple's total net sales, FY2007-FY2026, and iPhone net sales per unit sold (average selling price), FY2007-FY2018.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple fiscal year."
+          },
+          {
+            "name": "iphone_net_sales",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "iPhone net sales, USD millions (the latest-figure basis of iphone-annual.csv)."
+          },
+          {
+            "name": "apple_total_net_sales",
+            "type": "integer",
+            "constraints": {
+              "required": true
+            },
+            "description": "Apple total net sales, USD millions, from the same filing as iphone_net_sales."
+          },
+          {
+            "name": "iphone_share_pct",
+            "type": "number",
+            "description": "Derived: iphone_net_sales divided by apple_total_net_sales, as a percentage (two decimals)."
+          },
+          {
+            "name": "iphone_units_sold",
+            "type": "integer",
+            "description": "iPhone units sold, thousands (FY2007-FY2018 only; empty after)."
+          },
+          {
+            "name": "iphone_asp_usd",
+            "type": "integer",
+            "description": "Derived: iPhone net sales divided by units sold, in US dollars per unit (FY2007-FY2018 only). Net sales include accessories to FY2010 and, for FY2017-FY2018, are on a different basis from the units (see note)."
+          },
+          {
+            "name": "derived",
+            "type": "boolean",
+            "description": "true: the shares and average selling prices are computed here, not reported by Apple."
+          },
+          {
+            "name": "accession_net_sales",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "Accession of the filing iphone_net_sales comes from."
+          },
+          {
+            "name": "accession_total",
+            "type": "string",
+            "constraints": {
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            "description": "Accession of the filing apple_total_net_sales comes from."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Basis notes for the year."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year"
         ]
       }
     }

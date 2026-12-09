@@ -9,7 +9,7 @@
 //
 // Raw filings are cached in cache/ (git-ignored; reused on later runs). For each filing,
 // archive/filings.csv records the URL, byte size and sha256, and archive/extracts/<accession>.txt
-// keeps every HTML table in the document that has a row starting "iPhone", one row per line,
+// keeps every HTML table in the document that has a row starting "iPhone" (in 10-Ks also "Americas"), one row per line,
 // cells separated by tabs (the "net sales by category" and "unit sales by product" tables of
 // the MD&A, and the segment/product notes). scripts/build.mjs rebuilds the CSVs from archive/ alone.
 //
@@ -72,7 +72,10 @@ for (const f of periodic.sort((a, b) => a.filingDate.localeCompare(b.filingDate)
   const acc = f.accessionNumber;
   const url = docUrl(acc, f.primaryDocument);
   const buf = await get(url, `${acc}.htm`);
-  const ts = tables(buf.toString("utf8")).map((t, i) => [i + 1, t]).filter(([, t]) => t.some((r) => /^iPhone/.test(r[0])));
+  // Tables with an iPhone row (net sales by category, units), and in 10-Ks also tables with an
+  // Americas row (net sales by region: in the FY2019 and later 10-Ks these have no iPhone row).
+  const isK = f.form.startsWith("10-K");
+  const ts = tables(buf.toString("utf8")).map((t, i) => [i + 1, t]).filter(([, t]) => t.some((r) => /^iPhone/.test(r[0]) || (isK && /^Americas/.test(r[0]))));
   const name = ts.length ? `extracts/${acc}.txt` : "";
   if (name) {
     writeFileSync(join(ARCHIVE, name), ts.map(([i, t]) => `TABLE ${i}\n` + t.map((r) => r.join("\t")).join("\n") + "\n").join(""));

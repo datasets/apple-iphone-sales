@@ -1,0 +1,838 @@
+table,fiscal_year,key,row_type,mix_group,label_as_reported,value,column,form,filed,period_of_filing,accession,filing_url
+category,2005,mac_desktops,component,,Desktops,3436,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,mac_portables,component,,Portables,2839,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,mac,category,mac,Total Mac net sales,6275,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,ipod,category,other,iPod,4540,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,other_music_related,category,services,Other music related products and services,899,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,peripherals_other_hardware,category,other,Peripherals and other hardware,1126,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,software_service_other,category,services,"Software, service, and other sales",1091,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2005,total,total,,Total net sales,13931,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,mac_desktops,component,,Desktops,3319,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,mac_portables,component,,Portables,4056,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,mac,category,mac,Total Mac net sales,7375,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,ipod,category,other,iPod,7676,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,other_music_related,category,services,Other music related products and services,1885,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,peripherals_other_hardware,category,other,Peripherals and other hardware,1100,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,software_service_other,category,services,"Software, service, and other sales",1279,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,total,total,,Total net sales,19315,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2006,mac_desktops,component,,Desktops,3319,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,mac_portables,component,,Portables,4056,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,mac,category,mac,Total Mac net sales,7375,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,ipod,category,other,iPod,7676,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,other_music_related,category,services,Other music related products and services,1885,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,peripherals_other_hardware,category,other,Peripherals and other hardware,1100,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,software_service_other,category,services,"Software, service, and other sales",1279,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2006,total,total,,Total net sales,19315,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,mac_desktops,component,,Desktops,4020,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,mac_portables,component,,Portables,6294,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,mac,category,mac,Total Mac net sales,10314,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,ipod,category,other,iPod,8305,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,other_music_related,category,services,Other music related products and services,2496,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,iphone,category,iphone,iPhone and related products and services,123,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,peripherals_other_hardware,category,other,Peripherals and other hardware,1260,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,software_service_other,category,services,"Software, service, and other sales",1508,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,total,total,,Total net sales,24006,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+category,2007,mac_desktops,component,,Desktops,4020,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,mac_portables,component,,Portables,6294,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,mac,category,mac,Total Mac net sales,10314,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,ipod,category,other,iPod,8305,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,other_music_related,category,services,Other music related products and services,2496,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,iphone,category,iphone,iPhone and related products and services,123,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,peripherals_other_hardware,category,other,Peripherals and other hardware,1260,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,software_service_other,category,services,"Software, service, and other sales",1508,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,total,total,,Total net sales,24006,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2007,mac_desktops,component,,Desktops,4020,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,mac_portables,component,,Portables,6294,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,mac,category,mac,Total Mac net sales,10314,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,ipod,category,other,iPod,8305,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,other_music_related,category,services,Other music related products and services,2496,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,iphone,category,iphone,iPhone and related products and services,123,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,peripherals_other_hardware,category,other,Peripherals and other hardware,1260,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,software_service_other,category,services,"Software, service and other sales",1508,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,total,total,,Total net sales,24006,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2007,mac_desktops,component,,Desktops,4023,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,mac_portables,component,,Portables,6313,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,mac,category,mac,Total Mac net sales,10336,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,ipod,category,other,iPod,8305,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,other_music_related,category,services,Other music related products and services,2496,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,iphone,category,iphone,iPhone and related products and services,630,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,peripherals_other_hardware,category,other,Peripherals and other hardware,1303,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,software_service_other,category,services,"Software, service and other sales",1508,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2007,total,total,,Total net sales,24578,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,mac_desktops,component,,Desktops,5603,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,mac_portables,component,,Portables,8673,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,mac,category,mac,Total Mac net sales,14276,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,ipod,category,other,iPod,9153,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,other_music_related,category,services,Other music related products and services,3340,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,iphone,category,iphone,iPhone and related products and services,1844,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,peripherals_other_hardware,category,other,Peripherals and other hardware,1659,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,software_service_other,category,services,"Software, service, and other sales",2207,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,total,total,,Total net sales,32479,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+category,2008,mac_desktops,component,,Desktops,5603,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,mac_portables,component,,Portables,8673,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,mac,category,mac,Total Mac net sales,14276,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,ipod,category,other,iPod,9153,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,other_music_related,category,services,Other music related products and services,3340,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,iphone,category,iphone,iPhone and related products and services,1844,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,peripherals_other_hardware,category,other,Peripherals and other hardware,1659,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,software_service_other,category,services,"Software, service and other sales",2207,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,total,total,,Total net sales,32479,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2008,mac_desktops,component,,Desktops,5622,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,mac_portables,component,,Portables,8732,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,mac,category,mac,Total Mac net sales,14354,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,ipod,category,other,iPod,9153,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,other_music_related,category,services,Other music related products and services,3340,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,iphone,category,iphone,iPhone and related products and services,6742,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,peripherals_other_hardware,category,other,Peripherals and other hardware,1694,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,software_service_other,category,services,"Software, service and other sales",2208,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,total,total,,Total net sales,37491,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2008,mac_desktops,component,,Desktops,5622,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,mac_portables,component,,Portables,8732,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,mac,category,mac,Total Mac net sales,14354,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,ipod,category,other,iPod,9153,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,other_music_related,category,services,Other music related products and services,3340,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,iphone,category,iphone,iPhone and related products and services,6742,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,ipad,category,ipad,iPad and related products and services,0,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,peripherals_other_hardware,category,other,Peripherals and other hardware,1694,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,software_service_other,category,services,"Software, service and other sales",2208,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2008,total,total,,Total net sales,37491,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,mac_desktops,component,,Desktops,4308,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,mac_portables,component,,Portables,9472,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,mac,category,mac,Total Mac net sales,13780,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,ipod,category,other,iPod,8091,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,other_music_related,category,services,Other music related products and services,4036,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,iphone,category,iphone,iPhone and related products and services,6754,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,peripherals_other_hardware,category,other,Peripherals and other hardware,1470,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,software_service_other,category,services,"Software, service and other sales",2406,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,total,total,,Total net sales,36537,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+category,2009,mac_desktops,component,,Desktops,4324,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,mac_portables,component,,Portables,9535,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,mac,category,mac,Total Mac net sales,13859,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,ipod,category,other,iPod,8091,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,other_music_related,category,services,Other music related products and services,4036,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,iphone,category,iphone,iPhone and related products and services,13033,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,peripherals_other_hardware,category,other,Peripherals and other hardware,1475,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,software_service_other,category,services,"Software, service and other sales",2411,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,total,total,,Total net sales,42905,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+category,2009,mac_desktops,component,,Desktops,4324,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,mac_portables,component,,Portables,9535,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,mac,category,mac,Total Mac net sales,13859,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,ipod,category,other,iPod,8091,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,other_music_related,category,services,Other music related products and services,4036,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,iphone,category,iphone,iPhone and related products and services,13033,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,ipad,category,ipad,iPad and related products and services,0,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,peripherals_other_hardware,category,other,Peripherals and other hardware,1475,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,software_service_other,category,services,"Software, service and other sales",2411,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,total,total,,Total net sales,42905,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2009,mac_desktops,component,,Desktops,4324,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,mac_portables,component,,Portables,9535,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,mac,category,mac,Total Mac net sales,13859,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,ipod,category,other,iPod,8091,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,other_music_related,category,services,Other music related products and services,4036,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,iphone,category,iphone,iPhone and related products and services,13033,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,ipad,category,ipad,iPad and related products and services,0,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,peripherals_other_hardware,category,other,Peripherals and other hardware,1475,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,software_service_other,category,services,"Software, service and other sales",2411,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2009,total,total,,Total net sales,42905,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,mac_desktops,component,,Desktops,6201,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,mac_portables,component,,Portables,11278,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,mac,category,mac,Total Mac net sales,17479,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,ipod,category,other,iPod,8274,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,other_music_related,category,services,Other music related products and services,4948,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,iphone,category,iphone,iPhone and related products and services,25179,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,ipad,category,ipad,iPad and related products and services,4958,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,peripherals_other_hardware,category,other,Peripherals and other hardware,1814,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,software_service_other,category,services,"Software, service and other sales",2573,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,total,total,,Total net sales,65225,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+category,2010,mac_desktops,component,,Desktops,6201,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,mac_portables,component,,Portables,11278,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,mac,category,mac,Total Mac net sales,17479,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,ipod,category,other,iPod,8274,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,other_music_related,category,services,Other music related products and services,4948,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,iphone,category,iphone,iPhone and related products and services,25179,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,ipad,category,ipad,iPad and related products and services,4958,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,peripherals_other_hardware,category,other,Peripherals and other hardware,1814,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,software_service_other,category,services,"Software, service and other sales",2573,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,total,total,,Total net sales,65225,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2010,mac_desktops,component,,Desktops,6201,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,mac_portables,component,,Portables,11278,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,mac,category,mac,Total Mac net sales,17479,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,ipod,category,other,iPod,8274,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,other_music_related,category,services,Other music related products and services,4948,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,iphone,category,iphone,iPhone and related products and services,25179,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,ipad,category,ipad,iPad and related products and services,4958,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,peripherals_other_hardware,category,other,Peripherals and other hardware,1814,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,software_service_other,category,services,"Software, service and other sales",2573,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2010,total,total,,Total net sales,65225,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,mac_desktops,component,,Desktops,6439,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,mac_portables,component,,Portables,15344,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,mac,category,mac,Total Mac net sales,21783,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,ipod,category,other,iPod,7453,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,other_music_related,category,services,Other music related products and services,6314,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,iphone,category,iphone,iPhone and related products and services,47057,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,ipad,category,ipad,iPad and related products and services,20358,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,peripherals_other_hardware,category,other,Peripherals and other hardware,2330,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,software_service_other,category,services,"Software, service and other sales",2954,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,total,total,,Total net sales,108249,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+category,2011,mac_desktops,component,,Desktops,6439,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,mac_portables,component,,Portables,15344,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,mac,category,mac,Total Mac net sales,21783,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,ipod,category,other,iPod,7453,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,other_music_related,category,services,Other music related products and services,6314,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,iphone,category,iphone,iPhone and related products and services,47057,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,ipad,category,ipad,iPad and related products and services,20358,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,peripherals_other_hardware,category,other,Peripherals and other hardware,2330,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,software_service_other,category,services,"Software, service and other sales",2954,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,total,total,,Total net sales,108249,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2011,iphone,category,iphone,iPhone,45998,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2011,ipad,category,ipad,iPad,19168,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2011,mac,category,mac,Mac,21783,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2011,ipod,category,other,iPod,7453,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2011,itunes_software_services,category,services,"iTunes, software and services",9373,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2011,accessories,category,other,Accessories,4474,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2011,total,total,,Total net sales,108249,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,mac_desktops,component,,Desktops,6040,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,mac_portables,component,,Portables,17181,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,mac,category,mac,Total Mac net sales,23221,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,ipod,category,other,iPod,5615,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,other_music_related,category,services,Other music related products and services,8534,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,iphone,category,iphone,iPhone and related products and services,80477,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,ipad,category,ipad,iPad and related products and services,32424,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,peripherals_other_hardware,category,other,Peripherals and other hardware,2778,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,software_service_other,category,services,"Software, service and other sales",3459,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,total,total,,Total net sales,156508,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+category,2012,iphone,category,iphone,iPhone,78692,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,ipad,category,ipad,iPad,30945,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,mac,category,mac,Mac,23221,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,ipod,category,other,iPod,5615,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,itunes_software_services,category,services,"iTunes, software and services",12890,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,accessories,category,other,Accessories,5145,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,total,total,,Total net sales,156508,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2012,iphone,category,iphone,iPhone,78692,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2012,ipad,category,ipad,iPad,30945,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2012,mac,category,mac,Mac,23221,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2012,ipod,category,other,iPod,5615,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2012,itunes_software_services,category,services,"iTunes, Software and Services",12890,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2012,accessories,category,other,Accessories,5145,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2012,total,total,,Total net sales,156508,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,iphone,category,iphone,iPhone,91279,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,ipad,category,ipad,iPad,31980,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,mac,category,mac,Mac,21483,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,ipod,category,other,iPod,4411,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,itunes_software_services,category,services,"iTunes, software and services",16051,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,accessories,category,other,Accessories,5706,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,total,total,,Total net sales,170910,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+category,2013,iphone,category,iphone,iPhone,91279,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,ipad,category,ipad,iPad,31980,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,mac,category,mac,Mac,21483,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,ipod,category,other,iPod,4411,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,itunes_software_services,category,services,"iTunes, Software and Services",16051,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,accessories,category,other,Accessories,5706,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,total,total,,Total net sales,170910,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2013,iphone,category,iphone,iPhone,91279,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2013,ipad,category,ipad,iPad,31980,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2013,mac,category,mac,Mac,21483,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2013,services,category,services,Services,16051,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2013,other_products,category,other,Other Products,10117,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2013,total,total,,Total net sales,170910,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,iphone,category,iphone,iPhone,101991,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,ipad,category,ipad,iPad,30283,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,mac,category,mac,Mac,24079,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,ipod,category,other,iPod,2286,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,itunes_software_services,category,services,"iTunes, Software and Services",18063,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,accessories,category,other,Accessories,6093,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,total,total,,Total net sales,182795,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+category,2014,iphone,category,iphone,iPhone,101991,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,ipad,category,ipad,iPad,30283,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,mac,category,mac,Mac,24079,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,services,category,services,Services,18063,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,other_products,category,other,Other Products,8379,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,total,total,,Total net sales,182795,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2014,iphone,category,iphone,iPhone,101991,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2014,ipad,category,ipad,iPad,30283,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2014,mac,category,mac,Mac,24079,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2014,services,category,services,Services,18063,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2014,other_products,category,other,Other Products,8379,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2014,total,total,,Total net sales,182795,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,iphone,category,iphone,iPhone,155041,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2015,ipad,category,ipad,iPad,23227,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2015,mac,category,mac,Mac,25471,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2015,services,category,services,Services,19909,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2015,other_products,category,other,Other Products,10067,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2015,total,total,,Total net sales,233715,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+category,2015,iphone,category,iphone,iPhone,155041,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,ipad,category,ipad,iPad,23227,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,mac,category,mac,Mac,25471,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,services,category,services,Services,19909,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,other_products,category,other,Other Products,10067,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,total,total,,Total net sales,233715,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2015,iphone,category,iphone,iPhone,155041,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2015,ipad,category,ipad,iPad,23227,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2015,mac,category,mac,Mac,25471,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2015,services,category,services,Services,19909,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2015,other_products,category,other,Other Products,10067,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2015,total,total,,Total net sales,233715,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,iphone,category,iphone,iPhone,136700,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2016,ipad,category,ipad,iPad,20628,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2016,mac,category,mac,Mac,22831,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2016,services,category,services,Services,24348,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2016,other_products,category,other,Other Products,11132,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2016,total,total,,Total net sales,215639,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+category,2016,iphone,category,iphone,iPhone,136700,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,ipad,category,ipad,iPad,20628,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,mac,category,mac,Mac,22831,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,services,category,services,Services,24348,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,other_products,category,other,Other Products,11132,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,total,total,,Total net sales,215639,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2016,iphone,category,iphone,iPhone,136700,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2016,ipad,category,ipad,iPad,20628,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2016,mac,category,mac,Mac,22831,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2016,services,category,services,Services,24348,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2016,other_products,category,other,Other Products,11132,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2016,total,total,,Total net sales,215639,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,iphone,category,iphone,iPhone,141319,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2017,ipad,category,ipad,iPad,19222,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2017,mac,category,mac,Mac,25850,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2017,services,category,services,Services,29980,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2017,other_products,category,other,Other Products,12863,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2017,total,total,,Total net sales,229234,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+category,2017,iphone,category,iphone,iPhone,141319,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,ipad,category,ipad,iPad,19222,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,mac,category,mac,Mac,25850,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,services,category,services,Services,29980,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,other_products,category,other,Other Products,12863,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,total,total,,Total net sales,229234,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2017,iphone,category,iphone,iPhone,139337,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2017,mac,category,mac,Mac,25569,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2017,ipad,category,ipad,iPad,18802,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2017,wearables_home_accessories,category,other,"Wearables, Home and Accessories",12826,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2017,services,category,services,Services,32700,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2017,total,total,,Total net sales,229234,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,iphone,category,iphone,iPhone,166699,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2018,ipad,category,ipad,iPad,18805,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2018,mac,category,mac,Mac,25484,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2018,services,category,services,Services,37190,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2018,other_products,category,other,Other Products,17417,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2018,total,total,,Total net sales,265595,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+category,2018,iphone,category,iphone,iPhone,164888,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,mac,category,mac,Mac,25198,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,ipad,category,ipad,iPad,18380,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,wearables_home_accessories,category,other,"Wearables, Home and Accessories",17381,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,services,category,services,Services,39748,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,total,total,,Total net sales,265595,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2018,iphone,category,iphone,iPhone,164888,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2018,mac,category,mac,Mac,25198,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2018,ipad,category,ipad,iPad,18380,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2018,wearables_home_accessories,category,other,"Wearables, Home and Accessories",17381,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2018,services,category,services,Services,39748,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2018,total,total,,Total net sales,265595,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,iphone,category,iphone,iPhone,142381,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2019,mac,category,mac,Mac,25740,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2019,ipad,category,ipad,iPad,21280,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2019,wearables_home_accessories,category,other,"Wearables, Home and Accessories",24482,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2019,services,category,services,Services,46291,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2019,total,total,,Total net sales,260174,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+category,2019,iphone,category,iphone,iPhone,142381,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,mac,category,mac,Mac,25740,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,ipad,category,ipad,iPad,21280,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,wearables_home_accessories,category,other,"Wearables, Home and Accessories",24482,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,services,category,services,Services,46291,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,total,total,,Total net sales,260174,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2019,iphone,category,iphone,iPhone,142381,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2019,mac,category,mac,Mac,25740,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2019,ipad,category,ipad,iPad,21280,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2019,wearables_home_accessories,category,other,"Wearables, Home and Accessories",24482,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2019,services,category,services,Services,46291,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2019,total,total,,Total net sales,260174,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,iphone,category,iphone,iPhone,137781,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2020,mac,category,mac,Mac,28622,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2020,ipad,category,ipad,iPad,23724,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2020,wearables_home_accessories,category,other,"Wearables, Home and Accessories",30620,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2020,services,category,services,Services,53768,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2020,total,total,,Total net sales,274515,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+category,2020,iphone,category,iphone,iPhone,137781,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,mac,category,mac,Mac,28622,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,ipad,category,ipad,iPad,23724,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,wearables_home_accessories,category,other,"Wearables, Home and Accessories",30620,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,services,category,services,Services,53768,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,total,total,,Total net sales,274515,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2020,iphone,category,iphone,iPhone,137781,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2020,mac,category,mac,Mac,28622,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2020,ipad,category,ipad,iPad,23724,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2020,wearables_home_accessories,category,other,"Wearables, Home and Accessories",30620,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2020,services,category,services,Services,53768,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2020,total,total,,Total net sales,274515,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,iphone,category,iphone,iPhone,191973,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2021,mac,category,mac,Mac,35190,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2021,ipad,category,ipad,iPad,31862,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2021,wearables_home_accessories,category,other,"Wearables, Home and Accessories",38367,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2021,services,category,services,Services,68425,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2021,total,total,,Total net sales,365817,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+category,2021,iphone,category,iphone,iPhone,191973,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,mac,category,mac,Mac,35190,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,ipad,category,ipad,iPad,31862,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,wearables_home_accessories,category,other,"Wearables, Home and Accessories",38367,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,services,category,services,Services,68425,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,total,total,,Total net sales,365817,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2021,iphone,category,iphone,iPhone,191973,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2021,mac,category,mac,Mac,35190,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2021,ipad,category,ipad,iPad,31862,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2021,wearables_home_accessories,category,other,"Wearables, Home and Accessories",38367,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2021,services,category,services,Services,68425,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2021,total,total,,Total net sales,365817,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,iphone,category,iphone,iPhone,205489,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2022,mac,category,mac,Mac,40177,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2022,ipad,category,ipad,iPad,29292,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2022,wearables_home_accessories,category,other,"Wearables, Home and Accessories",41241,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2022,services,category,services,Services,78129,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2022,total,total,,Total net sales,394328,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+category,2022,iphone,category,iphone,iPhone,205489,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,mac,category,mac,Mac,40177,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,ipad,category,ipad,iPad,29292,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,wearables_home_accessories,category,other,"Wearables, Home and Accessories",41241,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,services,category,services,Services,78129,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,total,total,,Total net sales,394328,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2022,iphone,category,iphone,iPhone,205489,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2022,mac,category,mac,Mac,40177,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2022,ipad,category,ipad,iPad,29292,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2022,wearables_home_accessories,category,other,"Wearables, Home and Accessories",41241,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2022,services,category,services,Services,78129,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2022,total,total,,Total net sales,394328,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,iphone,category,iphone,iPhone,200583,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2023,mac,category,mac,Mac,29357,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2023,ipad,category,ipad,iPad,28300,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2023,wearables_home_accessories,category,other,"Wearables, Home and Accessories",39845,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2023,services,category,services,Services,85200,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2023,total,total,,Total net sales,383285,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+category,2023,iphone,category,iphone,iPhone,200583,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,mac,category,mac,Mac,29357,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,ipad,category,ipad,iPad,28300,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,wearables_home_accessories,category,other,"Wearables, Home and Accessories",39845,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,services,category,services,Services,85200,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,total,total,,Total net sales,383285,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2023,iphone,category,iphone,iPhone,200583,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2023,mac,category,mac,Mac,29357,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2023,ipad,category,ipad,iPad,28300,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2023,wearables_home_accessories,category,other,"Wearables, Home and Accessories",39845,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2023,services,category,services,Services,85200,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2023,total,total,,Total net sales,383285,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,iphone,category,iphone,iPhone,201183,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2024,mac,category,mac,Mac,29984,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2024,ipad,category,ipad,iPad,26694,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2024,wearables_home_accessories,category,other,"Wearables, Home and Accessories",37005,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2024,services,category,services,Services,96169,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2024,total,total,,Total net sales,391035,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+category,2024,iphone,category,iphone,iPhone,201183,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,mac,category,mac,Mac,29984,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,ipad,category,ipad,iPad,26694,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,wearables_home_accessories,category,other,"Wearables, Home and Accessories",37005,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,services,category,services,Services,96169,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,total,total,,Total net sales,391035,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2024,iphone,category,iphone,iPhone,201183,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2024,mac,category,mac,Mac,29984,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2024,ipad,category,ipad,iPad,26694,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2024,wearables_home_accessories,category,other,"Wearables, Home and Accessories",37005,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2024,services,category,services,Services,96169,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2024,total,total,,Total net sales,391035,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2025,iphone,category,iphone,iPhone,209586,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2025,mac,category,mac,Mac,33708,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2025,ipad,category,ipad,iPad,28023,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2025,wearables_home_accessories,category,other,"Wearables, Home and Accessories",35686,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2025,services,category,services,Services,109158,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2025,total,total,,Total net sales,416161,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+category,2025,iphone,category,iphone,iPhone,209586,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2025,mac,category,mac,Mac,33708,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2025,ipad,category,ipad,iPad,28023,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2025,wearables_home_accessories,category,other,"Wearables, Home and Accessories",35686,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2025,services,category,services,Services,109158,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2025,total,total,,Total net sales,416161,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2026,iphone,category,iphone,iPhone,254098,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2026,mac,category,mac,Mac,37929,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2026,ipad,category,ipad,iPad,27929,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2026,wearables_home_accessories,category,other,"Wearables, Home and Accessories",35577,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2026,services,category,services,Services,123301,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+category,2026,total,total,,Total net sales,478834,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2005,americas,region,,Americas net sales,6658,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2005,europe,region,,Europe net sales,3073,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2005,japan,region,,Japan net sales,924,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2005,retail,region,,Retail net sales,2278,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2005,other_segments,region,,Other Segments net sales,998,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2005,total,total,,Total net sales,13931,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,americas,region,,Americas net sales,9415,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,europe,region,,Europe net sales,4096,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,japan,region,,Japan net sales,1211,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,retail,region,,Retail net sales,3246,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,other_segments,region,,Other Segments net sales,1347,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,total,total,,Total net sales,19315,earlier year,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2006,americas,region,,Americas net sales,9415,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2006,europe,region,,Europe net sales,4096,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2006,japan,region,,Japan net sales,1211,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2006,retail,region,,Retail net sales,3246,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2006,other_segments,region,,Other Segments net sales,1347,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2006,total,total,,Total net sales,19315,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,americas,region,,Americas net sales,11596,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2007,europe,region,,Europe net sales,5460,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2007,japan,region,,Japan net sales,1082,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2007,retail,region,,Retail net sales,4115,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2007,other_segments,region,,Other Segments net sales,1753,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2007,total,total,,Total net sales,24006,current,10-K,2007-11-15,2007-09-29,0001047469-07-009340,https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm
+region,2007,americas,region,,Americas net sales,11596,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,europe,region,,Europe net sales,5460,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,japan,region,,Japan net sales,1082,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,retail,region,,Retail net sales,4115,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,other_segments,region,,Other Segments net sales,1753,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,total,total,,Total net sales,24006,earlier year,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2007,americas,region,,Americas net sales,11596,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2007,europe,region,,Europe net sales,5460,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2007,japan,region,,Japan net sales,1082,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2007,retail,region,,Retail net sales,4115,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2007,other_segments,region,,Other Segments net sales,1753,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2007,total,total,,Total net sales,24006,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2007,americas,region,,Americas net sales,11907,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2007,europe,region,,Europe net sales,5469,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2007,japan,region,,Japan net sales,1084,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2007,retail,region,,Retail net sales,4362,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2007,other_segments,region,,Other Segments net sales,1756,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2007,total,total,,Total net sales,24578,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,americas,region,,Americas net sales,14573,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2008,europe,region,,Europe net sales,7622,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2008,japan,region,,Japan net sales,1509,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2008,retail,region,,Retail net sales,6315,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2008,other_segments,region,,Other Segments net sales,2460,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2008,total,total,,Total net sales,32479,current,10-K,2008-11-05,2008-09-27,0001193125-08-224958,https://www.sec.gov/Archives/edgar/data/320193/000119312508224958/d10k.htm
+region,2008,americas,region,,Americas net sales,14573,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2008,europe,region,,Europe net sales,7622,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2008,japan,region,,Japan net sales,1509,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2008,retail,region,,Retail net sales,6315,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2008,other_segments,region,,Other Segments net sales,2460,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2008,total,total,,Total net sales,32479,earlier year,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2008,americas,region,,Americas net sales,16447,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,europe,region,,Europe net sales,9233,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,japan,region,,Japan net sales,1728,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,retail,region,,Retail net sales,7292,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,other_segments,region,,Other Segments net sales,2791,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,total,total,,Total net sales,37491,earlier year,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2008,americas,region,,Americas net sales,16552,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2008,europe,region,,Europe net sales,9233,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2008,japan,region,,Japan net sales,1728,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2008,asia_pacific,region,,Asia-Pacific net sales,2686,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2008,retail,region,,Retail net sales,7292,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2008,total,total,,Total net sales,37491,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,americas,region,,Americas net sales,16142,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2009,europe,region,,Europe net sales,9365,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2009,japan,region,,Japan net sales,1831,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2009,retail,region,,Retail net sales,6574,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2009,other_segments,region,,Other Segments net sales,2625,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2009,total,total,,Total net sales,36537,current,10-K,2009-10-27,2009-09-26,0001193125-09-214859,https://www.sec.gov/Archives/edgar/data/320193/000119312509214859/d10k.htm
+region,2009,americas,region,,Americas net sales,18887,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2009,europe,region,,Europe net sales,11810,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2009,japan,region,,Japan net sales,2279,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2009,retail,region,,Retail net sales,6656,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2009,other_segments,region,,Other Segments net sales,3273,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2009,total,total,,Total net sales,42905,current,10-K/A,2010-01-25,2009-09-26,0001193125-10-012091,https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm
+region,2009,americas,region,,Americas net sales,18981,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,europe,region,,Europe net sales,11810,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,japan,region,,Japan net sales,2279,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,asia_pacific,region,,Asia-Pacific net sales,3179,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,retail,region,,Retail net sales,6656,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,total,total,,Total net sales,42905,earlier year,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2009,americas,region,,Americas net sales,18981,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2009,europe,region,,Europe net sales,11810,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2009,japan,region,,Japan net sales,2279,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2009,asia_pacific,region,,Asia-Pacific net sales,3179,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2009,retail,region,,Retail net sales,6656,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2009,total,total,,Total net sales,42905,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,americas,region,,Americas net sales,24498,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2010,europe,region,,Europe net sales,18692,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2010,japan,region,,Japan net sales,3981,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2010,asia_pacific,region,,Asia-Pacific net sales,8256,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2010,retail,region,,Retail net sales,9798,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2010,total,total,,Total net sales,65225,current,10-K,2010-10-27,2010-09-25,0001193125-10-238044,https://www.sec.gov/Archives/edgar/data/320193/000119312510238044/d10k.htm
+region,2010,americas,region,,Americas net sales,24498,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,europe,region,,Europe net sales,18692,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,japan,region,,Japan net sales,3981,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,asia_pacific,region,,Asia-Pacific net sales,8256,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,retail,region,,Retail net sales,9798,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,total,total,,Total net sales,65225,earlier year,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2010,americas,region,,Americas net sales,24498,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2010,europe,region,,Europe net sales,18692,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2010,japan,region,,Japan net sales,3981,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2010,asia_pacific,region,,Asia-Pacific net sales,8256,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2010,retail,region,,Retail net sales,9798,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2010,total,total,,Total net sales,65225,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,americas,region,,Americas net sales,38315,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2011,europe,region,,Europe net sales,27778,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2011,japan,region,,Japan net sales,5437,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2011,asia_pacific,region,,Asia-Pacific net sales,22592,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2011,retail,region,,Retail net sales,14127,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2011,total,total,,Total net sales,108249,current,10-K,2011-10-26,2011-09-24,0001193125-11-282113,https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm
+region,2011,americas,region,,Americas net sales,38315,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,europe,region,,Europe net sales,27778,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,japan,region,,Japan net sales,5437,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,asia_pacific,region,,Asia-Pacific net sales,22592,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,retail,region,,Retail net sales,14127,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,total,total,,Total net sales,108249,earlier year,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2011,americas,region,,Americas,38315,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2011,europe,region,,Europe,27778,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2011,greater_china,region,,Greater China,12690,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2011,japan,region,,Japan,5437,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2011,rest_of_asia_pacific,region,,Rest of Asia Pacific,9902,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2011,retail,region,,Retail,14127,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2011,total,total,,Total net sales,108249,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,americas,region,,Americas net sales,57512,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2012,europe,region,,Europe net sales,36323,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2012,japan,region,,Japan net sales,10571,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2012,asia_pacific,region,,Asia-Pacific net sales,33274,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2012,retail,region,,Retail net sales,18828,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2012,total,total,,Total net sales,156508,current,10-K,2012-10-31,2012-09-29,0001193125-12-444068,https://www.sec.gov/Archives/edgar/data/320193/000119312512444068/d411355d10k.htm
+region,2012,americas,region,,Americas,57512,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,europe,region,,Europe,36323,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,greater_china,region,,Greater China,22533,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,japan,region,,Japan,10571,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,rest_of_asia_pacific,region,,Rest of Asia Pacific,10741,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,retail,region,,Retail,18828,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,total,total,,Total net sales,156508,earlier year,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2012,americas,region,,Americas,57512,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2012,europe,region,,Europe,36323,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2012,greater_china,region,,Greater China,22533,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2012,japan,region,,Japan,10571,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2012,rest_of_asia_pacific,region,,Rest of Asia Pacific,10741,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2012,retail,region,,Retail,18828,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2012,total,total,,Total net sales,156508,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,americas,region,,Americas,62739,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,europe,region,,Europe,37883,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,greater_china,region,,Greater China,25417,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,japan,region,,Japan,13462,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,rest_of_asia_pacific,region,,Rest of Asia Pacific,11181,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,retail,region,,Retail,20228,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,total,total,,Total net sales,170910,current,10-K,2013-10-30,2013-09-28,0001193125-13-416534,https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm
+region,2013,americas,region,,Americas,62739,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,europe,region,,Europe,37883,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,greater_china,region,,Greater China,25417,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,japan,region,,Japan,13462,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,rest_of_asia_pacific,region,,Rest of Asia Pacific,11181,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,retail,region,,Retail,20228,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,total,total,,Total net sales,170910,earlier year,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2013,americas,region,,Americas,77093,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2013,europe,region,,Europe,40980,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2013,greater_china,region,,Greater China,27016,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2013,japan,region,,Japan,13782,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2013,rest_of_asia_pacific,region,,Rest of Asia Pacific,12039,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2013,total,total,,Total net sales,170910,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,americas,region,,Americas,65232,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,europe,region,,Europe,40929,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,greater_china,region,,Greater China,29846,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,japan,region,,Japan,14982,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,rest_of_asia_pacific,region,,Rest of Asia Pacific,10344,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,retail,region,,Retail,21462,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,total,total,,Total net sales,182795,current,10-K,2014-10-27,2014-09-27,0001193125-14-383437,https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm
+region,2014,americas,region,,Americas,80095,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,europe,region,,Europe,44285,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,greater_china,region,,Greater China,31853,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,japan,region,,Japan,15314,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,rest_of_asia_pacific,region,,Rest of Asia Pacific,11248,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,total,total,,Total net sales,182795,earlier year,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2014,americas,region,,Americas,80095,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2014,europe,region,,Europe,44285,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2014,greater_china,region,,Greater China,31853,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2014,japan,region,,Japan,15314,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2014,rest_of_asia_pacific,region,,Rest of Asia Pacific,11248,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2014,total,total,,Total net sales,182795,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,americas,region,,Americas,93864,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2015,europe,region,,Europe,50337,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2015,greater_china,region,,Greater China,58715,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2015,japan,region,,Japan,15706,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2015,rest_of_asia_pacific,region,,Rest of Asia Pacific,15093,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2015,total,total,,Total net sales,233715,current,10-K,2015-10-28,2015-09-26,0001193125-15-356351,https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm
+region,2015,americas,region,,Americas,93864,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,europe,region,,Europe,50337,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,greater_china,region,,Greater China,58715,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,japan,region,,Japan,15706,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,rest_of_asia_pacific,region,,Rest of Asia Pacific,15093,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,total,total,,Total net sales,233715,earlier year,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2015,americas,region,,Americas,93864,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2015,europe,region,,Europe,50337,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2015,greater_china,region,,Greater China,58715,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2015,japan,region,,Japan,15706,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2015,rest_of_asia_pacific,region,,Rest of Asia Pacific,15093,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2015,total,total,,Total net sales,233715,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,americas,region,,Americas,86613,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2016,europe,region,,Europe,49952,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2016,greater_china,region,,Greater China,48492,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2016,japan,region,,Japan,16928,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2016,rest_of_asia_pacific,region,,Rest of Asia Pacific,13654,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2016,total,total,,Total net sales,215639,current,10-K,2016-10-26,2016-09-24,0001628280-16-020309,https://www.sec.gov/Archives/edgar/data/320193/000162828016020309/a201610-k9242016.htm
+region,2016,americas,region,,Americas,86613,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,europe,region,,Europe,49952,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,greater_china,region,,Greater China,48492,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,japan,region,,Japan,16928,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,rest_of_asia_pacific,region,,Rest of Asia Pacific,13654,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,total,total,,Total net sales,215639,earlier year,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2016,americas,region,,Americas,86613,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2016,europe,region,,Europe,49952,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2016,greater_china,region,,Greater China,48492,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2016,japan,region,,Japan,16928,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2016,rest_of_asia_pacific,region,,Rest of Asia Pacific,13654,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2016,total,total,,Total net sales,215639,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,americas,region,,Americas,96600,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2017,europe,region,,Europe,54938,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2017,greater_china,region,,Greater China,44764,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2017,japan,region,,Japan,17733,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2017,rest_of_asia_pacific,region,,Rest of Asia Pacific,15199,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2017,total,total,,Total net sales,229234,current,10-K,2017-11-03,2017-09-30,0000320193-17-000070,https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm
+region,2017,americas,region,,Americas,96600,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,europe,region,,Europe,54938,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,greater_china,region,,Greater China,44764,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,japan,region,,Japan,17733,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,rest_of_asia_pacific,region,,Rest of Asia Pacific,15199,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,total,total,,Total net sales,229234,earlier year,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2017,americas,region,,Americas,96600,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2017,europe,region,,Europe,54938,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2017,greater_china,region,,Greater China,44764,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2017,japan,region,,Japan,17733,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2017,rest_of_asia_pacific,region,,Rest of Asia Pacific,15199,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2017,total,total,,Total net sales,229234,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,americas,region,,Americas,112093,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2018,europe,region,,Europe,62420,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2018,greater_china,region,,Greater China,51942,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2018,japan,region,,Japan,21733,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2018,rest_of_asia_pacific,region,,Rest of Asia Pacific,17407,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2018,total,total,,Total net sales,265595,current,10-K,2018-11-05,2018-09-29,0000320193-18-000145,https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm
+region,2018,americas,region,,Americas,112093,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,europe,region,,Europe,62420,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,greater_china,region,,Greater China,51942,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,japan,region,,Japan,21733,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,rest_of_asia_pacific,region,,Rest of Asia Pacific,17407,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,total,total,,Total net sales,265595,earlier year,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2018,americas,region,,Americas,112093,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2018,europe,region,,Europe,62420,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2018,greater_china,region,,Greater China,51942,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2018,japan,region,,Japan,21733,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2018,rest_of_asia_pacific,region,,Rest of Asia Pacific,17407,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2018,total,total,,Total net sales,265595,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,americas,region,,Americas,116914,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2019,europe,region,,Europe,60288,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2019,greater_china,region,,Greater China,43678,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2019,japan,region,,Japan,21506,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2019,rest_of_asia_pacific,region,,Rest of Asia Pacific,17788,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2019,total,total,,Total net sales,260174,current,10-K,2019-10-31,2019-09-28,0000320193-19-000119,https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm
+region,2019,americas,region,,Americas,116914,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,europe,region,,Europe,60288,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,greater_china,region,,Greater China,43678,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,japan,region,,Japan,21506,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,rest_of_asia_pacific,region,,Rest of Asia Pacific,17788,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,total,total,,Total net sales,260174,earlier year,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2019,americas,region,,Americas,116914,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2019,europe,region,,Europe,60288,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2019,greater_china,region,,Greater China,43678,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2019,japan,region,,Japan,21506,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2019,rest_of_asia_pacific,region,,Rest of Asia Pacific,17788,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2019,total,total,,Total net sales,260174,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,americas,region,,Americas,124556,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2020,europe,region,,Europe,68640,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2020,greater_china,region,,Greater China,40308,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2020,japan,region,,Japan,21418,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2020,rest_of_asia_pacific,region,,Rest of Asia Pacific,19593,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2020,total,total,,Total net sales,274515,current,10-K,2020-10-30,2020-09-26,0000320193-20-000096,https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm
+region,2020,americas,region,,Americas,124556,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,europe,region,,Europe,68640,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,greater_china,region,,Greater China,40308,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,japan,region,,Japan,21418,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,rest_of_asia_pacific,region,,Rest of Asia Pacific,19593,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,total,total,,Total net sales,274515,earlier year,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2020,americas,region,,Americas,124556,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2020,europe,region,,Europe,68640,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2020,greater_china,region,,Greater China,40308,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2020,japan,region,,Japan,21418,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2020,rest_of_asia_pacific,region,,Rest of Asia Pacific,19593,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2020,total,total,,Total net sales,274515,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,americas,region,,Americas,153306,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2021,europe,region,,Europe,89307,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2021,greater_china,region,,Greater China,68366,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2021,japan,region,,Japan,28482,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2021,rest_of_asia_pacific,region,,Rest of Asia Pacific,26356,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2021,total,total,,Total net sales,365817,current,10-K,2021-10-29,2021-09-25,0000320193-21-000105,https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm
+region,2021,americas,region,,Americas,153306,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,europe,region,,Europe,89307,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,greater_china,region,,Greater China,68366,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,japan,region,,Japan,28482,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,rest_of_asia_pacific,region,,Rest of Asia Pacific,26356,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,total,total,,Total net sales,365817,earlier year,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2021,americas,region,,Americas,153306,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2021,europe,region,,Europe,89307,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2021,greater_china,region,,Greater China,68366,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2021,japan,region,,Japan,28482,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2021,rest_of_asia_pacific,region,,Rest of Asia Pacific,26356,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2021,total,total,,Total net sales,365817,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,americas,region,,Americas,169658,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2022,europe,region,,Europe,95118,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2022,greater_china,region,,Greater China,74200,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2022,japan,region,,Japan,25977,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2022,rest_of_asia_pacific,region,,Rest of Asia Pacific,29375,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2022,total,total,,Total net sales,394328,current,10-K,2022-10-28,2022-09-24,0000320193-22-000108,https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm
+region,2022,americas,region,,Americas,169658,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,europe,region,,Europe,95118,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,greater_china,region,,Greater China,74200,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,japan,region,,Japan,25977,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,rest_of_asia_pacific,region,,Rest of Asia Pacific,29375,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,total,total,,Total net sales,394328,earlier year,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2022,americas,region,,Americas,169658,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2022,europe,region,,Europe,95118,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2022,greater_china,region,,Greater China,74200,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2022,japan,region,,Japan,25977,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2022,rest_of_asia_pacific,region,,Rest of Asia Pacific,29375,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2022,total,total,,Total net sales,394328,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,americas,region,,Americas,162560,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2023,europe,region,,Europe,94294,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2023,greater_china,region,,Greater China,72559,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2023,japan,region,,Japan,24257,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2023,rest_of_asia_pacific,region,,Rest of Asia Pacific,29615,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2023,total,total,,Total net sales,383285,current,10-K,2023-11-03,2023-09-30,0000320193-23-000106,https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm
+region,2023,americas,region,,Americas,162560,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,europe,region,,Europe,94294,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,greater_china,region,,Greater China,72559,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,japan,region,,Japan,24257,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,rest_of_asia_pacific,region,,Rest of Asia Pacific,29615,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,total,total,,Total net sales,383285,earlier year,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2023,americas,region,,Americas,162560,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2023,europe,region,,Europe,94294,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2023,greater_china,region,,Greater China,72559,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2023,japan,region,,Japan,24257,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2023,rest_of_asia_pacific,region,,Rest of Asia Pacific,29615,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2023,total,total,,Total net sales,383285,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,americas,region,,Americas,167045,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2024,europe,region,,Europe,101328,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2024,greater_china,region,,Greater China,66952,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2024,japan,region,,Japan,25052,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2024,rest_of_asia_pacific,region,,Rest of Asia Pacific,30658,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2024,total,total,,Total net sales,391035,current,10-K,2024-11-01,2024-09-28,0000320193-24-000123,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+region,2024,americas,region,,Americas,167045,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,europe,region,,Europe,101328,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,greater_china,region,,Greater China,66952,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,japan,region,,Japan,25052,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,rest_of_asia_pacific,region,,Rest of Asia Pacific,30658,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,total,total,,Total net sales,391035,earlier year,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2024,americas,region,,Americas,167045,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2024,europe,region,,Europe,101328,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2024,greater_china,region,,Greater China,66952,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2024,japan,region,,Japan,25052,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2024,rest_of_asia_pacific,region,,Rest of Asia Pacific,30658,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2024,total,total,,Total net sales,391035,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2025,americas,region,,Americas,178353,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2025,europe,region,,Europe,111032,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2025,greater_china,region,,Greater China,64377,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2025,japan,region,,Japan,28703,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2025,rest_of_asia_pacific,region,,Rest of Asia Pacific,33696,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2025,total,total,,Total net sales,416161,current,10-K,2025-10-31,2025-09-27,0000320193-25-000079,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+region,2025,americas,region,,Americas,178353,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2025,europe,region,,Europe,111032,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2025,greater_china,region,,Greater China,64377,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2025,japan,region,,Japan,28703,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2025,rest_of_asia_pacific,region,,Rest of Asia Pacific,33696,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2025,total,total,,Total net sales,416161,earlier year,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2026,americas,region,,Americas,198083,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2026,europe,region,,Europe,127604,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2026,greater_china,region,,Greater China,82378,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2026,japan,region,,Japan,30908,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2026,rest_of_asia_pacific,region,,Rest of Asia Pacific,39861,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm
+region,2026,total,total,,Total net sales,478834,current,10-K,2026-11-03,2026-09-26,0000320193-26-000026,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm

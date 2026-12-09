@@ -60,3 +60,59 @@ Things to check:
 - No 10-K or 10-Q from FY2019 on reports iPhone units (the audit file has no units figure filed after 2018-11-05).
 - The licence quote against https://www.sec.gov/about/privacy-information, section "Website Dissemination".
 - Port check: every one of the 32 rows of the earlier version (`datasets/sec-filings` `data/apple-iphone/iphone-annual.csv`, live at datahub.io/datapressr/apple-iphone-sales) matches here after normalizing boolean capitalization, except for the FY2007 launch note wording ("late June 2007" is now "29 June 2007"); all 96 audit figures (fiscal year, measure, accession, value) match the FY rows of `data/iphone-all-reported.csv`. The quarterly file is new; the build checks every 10-Q year-to-date figure against the sum of the quarters.
+
+## Added 9 December 2026: Apple total net sales, categories, regions, iPhone share
+
+Claims (README "What stands out" bullets, Data, Series notes): the iPhone passed half of Apple's net sales in fiscal 2012 (50.3%) and has not been below half since (lowest, fiscal 2020, 50.2%); peak fiscal 2015, 66.3% ($155.0bn of $233.7bn); fiscal 2007 under 3% (2.6%), fiscal 2010 38.6%; since fiscal 2016 between 50.2% and 63.4%; fiscal 2026 53.1% ($254.1bn of $478.8bn). Fiscal 2026 mix: Services 25.8% ($123.3bn), Mac 7.9%, Wearables, Home and Accessories 7.4%, iPad 5.8%; Services 9.4% in fiscal 2013. Greater China 11.7% (fiscal 2011), 25.1% (2015, $58.7bn), 14.7% (2020), 17.2% (2026, $82.4bn); Americas 41.4% and Europe 26.6% in 2026. Net sales per iPhone (derived): $629 (2012), $671 (2015), $757 (2018; $766 on first-reported net sales). Totals restated in the January 2010 10-K/A: FY2007 24,006 to 24,578; FY2008 32,479 to 37,491; FY2009 36,537 to 42,905. Counts: 137 category rows (109 categories, 20 totals, 8 Mac components), 122 region rows, 20 share rows (all FY2007-FY2026), 837 audit figures from 21 filings (20 10-Ks and one 10-K/A, including the FY2005-FY2006 comparison years). Percentages are computed from the raw values and rounded once (the CSV's two-decimal shares are not re-rounded; e.g. FY2024 is 51.4%). Build checks (in `scripts/build-mix.mjs`): categories and regions add to the total in every filing, MD&A and notes tables agree, category and region totals agree, iPhone figures equal `iphone-annual.csv`.
+
+Method: net sales by category and by segment are read from the MD&A tables of each 10-K and 10-K/A (three fiscal years each); each year's value is the one in the latest filing that reports it, `first_reported_value` the one under the same key in the first. The share is value / total from the same filing; the price is iPhone net sales x 1000 / units (thousands), rounded to a dollar.
+
+Recompute (run in the dataset root):
+
+```sh
+node scripts/recompute-mix.mjs
+```
+
+Output:
+
+```
+{
+  shares: '2007:2.6 2008:18.0 2009:30.4 2010:38.6 2011:42.5 2012:50.3 2013:53.4 2014:55.8 2015:66.3 2016:63.4 2017:60.8 2018:62.1 2019:54.7 2020:50.2 2021:52.5 2022:52.1 2023:52.3 2024:51.4 2025:50.4 2026:53.1',
+  peak: [ '2015', '66.3', '155041', '233715' ],
+  low2012on: [ '2020', '50.2' ],
+  firstAbove50: '2012 50.3',
+  allAboveHalfFrom2012: true,
+  range2016on: [ '50.2', '63.4' ],
+  y2007: '2.6',
+  y2010: '38.6',
+  y2026: [ '53.1', '254098', '478834' ],
+  mix2026: 'services 123301 25.8; mac 37929 7.9; wearables_home_accessories 35577 7.4; ipad 27929 5.8',
+  services2013: [ 16051, '9.4' ],
+  greaterChina: '2011 12690 11.7; 2015 58715 25.1; 2020 40308 14.7; 2026 82378 17.2',
+  americas2026: '41.4',
+  europe2026: '26.6',
+  asp: '2007:454 2008:580 2009:629 2010:630 2011:636 2012:629 2013:607 2014:603 2015:671 2016:645 2017:643 2018:757',
+  asp2018_firstReported: '766',
+  totalsRestated: '2007 24006->24578; 2008 32479->37491; 2009 36537->42905',
+  rows: {
+    category: 137,
+    region: 122,
+    share: 20,
+    audit: 837,
+    auditFilings: 21
+  },
+  iphoneRowsMatchAnnual: true,
+  catSumsToTotal: true,
+  regSumsToTotal: true
+}
+```
+
+Things to check:
+
+- FY2026 total 478,834 and categories (iPhone 254,098; Mac 37,929; iPad 27,929; Wearables, Home and Accessories 35,577; Services 123,301) and regions (Americas 198,083; Europe 127,604; Greater China 82,378; Japan 30,908; Rest of Asia Pacific 39,861) against the FY2026 10-K, 0000320193-26-000026.
+- FY2015 total 233,715 and Greater China 58,715 against the FY2017 10-K, 0000320193-17-000070 (FY2015 column), and FY2011 Greater China 12,690 against the FY2013 10-K, 0001193125-13-416534.
+- FY2008 total 37,491 (restated) against the FY2010 10-K, 0001193125-10-238044, and 32,479 (first reported) against the FY2008 10-K, 0001193125-08-224958.
+- FY2013 Services 16,051 against the FY2015 10-K, 0001193125-15-356351.
+- Units 217,722 (FY2018) and net sales 166,699 for the first-reported price: FY2018 10-K, 0000320193-18-000145.
+
+Codex fact check (gpt-6.1-sol, read-only, 9 Dec 2026): first verdict FAIL on documentation only (FY2024 share double-rounded to 51.5% instead of 51.4%; README range 50-63% should be 50.2-63.4%; wording on first-reported years, causal wording on Greater China, row counts, 10-K/A count). All fixed above; 13 sampled rows across eras matched their filings.

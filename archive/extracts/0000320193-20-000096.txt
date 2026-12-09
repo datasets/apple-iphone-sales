@@ -7,6 +7,15 @@ iPad (1)	23,724	11	%	21,280	16	%	18,380
 Wearables, Home and Accessories (1)(2)	30,620	25	%	24,482	41	%	17,381
 Services (3)	53,768	16	%	46,291	16	%	39,748
 Total net sales	$	274,515	6	%	$	260,174	(2)	%	$	265,595
+TABLE 17
+2020	Change	2019	Change	2018
+Net sales by reportable segment:
+Americas	$	124,556	7	%	$	116,914	4	%	$	112,093
+Europe	68,640	14	%	60,288	(3)	%	62,420
+Greater China	40,308	(8)	%	43,678	(16)	%	51,942
+Japan	21,418	—	%	21,506	(1)	%	21,733
+Rest of Asia Pacific	19,593	10	%	17,788	2	%	17,407
+Total net sales	$	274,515	6	%	$	260,174	(2)	%	$	265,595
 TABLE 32
 2020	2019	2018
 iPhone (1)	$	137,781	$	142,381	$	164,888
@@ -15,3 +24,20 @@ iPad (1)	23,724	21,280	18,380
 Wearables, Home and Accessories (1)(2)	30,620	24,482	17,381
 Services (3)	53,768	46,291	39,748
 Total net sales (4)	$	274,515	$	260,174	$	265,595
+TABLE 59
+2020	2019	2018
+Americas:
+Net sales	$	124,556	$	116,914	$	112,093
+Operating income	$	37,722	$	35,099	$	34,864
+Europe:
+Net sales	$	68,640	$	60,288	$	62,420
+Operating income	$	22,170	$	19,195	$	19,955
+Greater China:
+Net sales	$	40,308	$	43,678	$	51,942
+Operating income	$	15,261	$	16,232	$	19,742
+Japan:
+Net sales	$	21,418	$	21,506	$	21,733
+Operating income	$	9,279	$	9,369	$	9,500
+Rest of Asia Pacific:
+Net sales	$	19,593	$	17,788	$	17,407
+Operating income	$	6,808	$	6,055	$	6,181
