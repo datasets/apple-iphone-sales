@@ -1,7 +1,7 @@
 {
   "name": "apple-iphone-sales",
-  "title": "Apple iPhone Sales and Apple's Net Sales by Category and Region, FY2007-FY2026",
-  "description": "Apple's iPhone net sales by fiscal year and quarter from FY2007 to FY2026, and iPhone units sold from FY2007 to FY2018 (a closed series: Apple stopped reporting units after FY2018), with Apple's total net sales, net sales by product category and net sales by region by fiscal year, so the iPhone's share of Apple can be followed over 20 years. Taken from the tables in Apple's 10-K and 10-Q filings on SEC EDGAR. The annual files retain the latest available values alongside first-reported values; iPhone Q4 values, shares and average selling prices are derived. Audit files preserve individual reported observations. Every row cites its source filing. Updated quarterly from SEC EDGAR.",
+  "title": "Apple iPhone Sales by Year and Quarter",
+  "description": "Apple sold a record $254 billion of iPhones in fiscal 2026, just over half of everything it sold. iPhone sales by year and quarter since the 2007 launch, units sold until Apple stopped reporting them in 2018, and Apple's sales by product and region, all from its SEC filings and updated each quarter.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/apple-iphone-sales",
@@ -882,6 +882,77 @@
         "primaryKey": [
           "fiscal_year"
         ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "iphone-net-sales",
+      "title": "iPhone sales hit a record $254 billion in fiscal 2026",
+      "description": "iPhone net sales by Apple fiscal year (to late September), billions of US dollars.",
+      "resources": [
+        "iphone-share-of-apple-annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "datum.iphone_net_sales / 1000",
+            "as": "billions"
+          },
+          {
+            "calculate": "datum.iphone_share_pct",
+            "as": "share"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "fiscal_year",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0,
+              "values": [
+                2007,
+                2010,
+                2014,
+                2018,
+                2022,
+                2026
+              ]
+            }
+          },
+          "y": {
+            "field": "billions",
+            "type": "quantitative",
+            "title": "iPhone net sales ($ billion)"
+          },
+          "tooltip": [
+            {
+              "field": "fiscal_year",
+              "type": "ordinal",
+              "title": "Fiscal year"
+            },
+            {
+              "field": "billions",
+              "type": "quantitative",
+              "format": ",.1f",
+              "title": "iPhone sales ($ billion)"
+            },
+            {
+              "field": "share",
+              "type": "quantitative",
+              "format": ".0f",
+              "title": "Share of Apple sales (%)"
+            }
+          ]
+        }
       }
     }
   ]

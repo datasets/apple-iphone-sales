@@ -1,4 +1,4 @@
-Apple's iPhone sales from its own filings with the US Securities and Exchange Commission (SEC): net sales by fiscal year and quarter from FY2007 to FY2026, and units sold from FY2007 to FY2018, alongside Apple's total net sales, net sales by product category and net sales by region by fiscal year, so the iPhone's share of Apple can be followed over 20 years. **Units are a closed series: Apple stopped reporting how many iPhones it sells after fiscal 2018.** The annual and quarterly files retain the latest available values alongside first-reported values; Q4 values are derived. The audit file preserves individual reported observations. Every row cites its source filing. In fiscal 2026 (the year to 26 September 2026) iPhone net sales were $254.1 billion, 53.1% of Apple's $478.8 billion.
+Apple sold a record $254 billion of iPhones in fiscal 2026, just over half of everything it sold. iPhone sales by year and quarter since the 2007 launch, units sold until Apple stopped reporting them in 2018, and Apple's sales by product and region, all from its SEC filings and updated each quarter.
 
 ## What stands out
 
