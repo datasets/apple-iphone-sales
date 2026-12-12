@@ -918,14 +918,7 @@
             "title": null,
             "axis": {
               "labelAngle": 0,
-              "values": [
-                2007,
-                2010,
-                2014,
-                2018,
-                2022,
-                2026
-              ]
+              "labelOverlap": true
             }
           },
           "y": {
